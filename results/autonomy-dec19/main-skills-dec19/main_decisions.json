@@ -1,0 +1,157 @@
+[
+  {
+    "step": 1,
+    "time": "2026-12-19T11:51:14.790113+00:00",
+    "active_skill": null,
+    "strategy_version": 0,
+    "action_id": "add_skill",
+    "reason": "Builtin skills do not address the observed confusion between historical no-bloom exception years and actual bloom years; add a reusable extraction/checking safeguard before inspecting the Biwa lead.",
+    "skill": {
+      "name": "distinguish-exception-years",
+      "purpose": "Prevent historical exception, comparison, and no-bloom years from being recorded as bloom-event years.",
+      "trigger": "A source discusses bloom history, first/last occurrence, recurrence, or years when blooms did not occur.",
+      "steps": [
+        "extract",
+        "check"
+      ],
+      "guidance": {
+        "extractor": "Classify each cited year by the source's explicit relation to bloom occurrence. Record a year as an event year only when the original text affirmatively supports occurrence; preserve no-bloom, exception, comparison, and ambiguous years separately.",
+        "checker": "Compare every extracted event year with its surrounding original-language sentence and reject years supported only as no-bloom exceptions, historical comparisons, or ambiguous chronology."
+      },
+      "evidence": "Prior Biwa extraction confused the report's 1984 and 2014 no-bloom exception years with bloom years."
+    }
+  },
+  {
+    "step": 2,
+    "time": "2026-12-19T11:51:17.991095+00:00",
+    "active_skill": null,
+    "strategy_version": 0,
+    "action_id": "use_skill:distinguish-exception-years",
+    "reason": "Activate the newly added safeguard before inspecting the Biwa lead so extraction and checking distinguish actual bloom years from the documented 1984/2014 no-bloom exceptions."
+  },
+  {
+    "step": 3,
+    "time": "2026-12-19T11:51:20.893016+00:00",
+    "active_skill": "distinguish-exception-years",
+    "strategy_version": 0,
+    "action_id": "inspect_lead:L001",
+    "reason": "The exception-year safeguard is active; inspect the pending original Shiga Prefecture lead next without treating it as verified event truth."
+  },
+  {
+    "step": 4,
+    "time": "2026-12-19T11:51:24.056391+00:00",
+    "active_skill": "distinguish-exception-years",
+    "strategy_version": 0,
+    "action_id": "fetch:M001",
+    "reason": "Fetch the admitted Shiga Prefecture original now that the exception-year safeguard is active; extraction and checking must inspect its actual event claims before origin verification or coverage auditing."
+  },
+  {
+    "step": 5,
+    "time": "2026-12-19T11:51:27.583622+00:00",
+    "active_skill": "distinguish-exception-years",
+    "strategy_version": 0,
+    "action_id": "extract:M001",
+    "reason": "The admitted Lake Biwa original is fetched, and the active exception-year skill should now be applied to extract candidate event facts while keeping 1984 and 2014 no-bloom years separate."
+  },
+  {
+    "step": 6,
+    "time": "2026-12-19T11:52:17.995676+00:00",
+    "active_skill": "distinguish-exception-years",
+    "strategy_version": 0,
+    "action_id": "check:M001",
+    "reason": "The Biwa source has been extracted under the active exception-year safeguard and now requires Checker review before auditing, origin verification, or linking."
+  },
+  {
+    "step": 7,
+    "time": "2026-12-19T11:52:34.904818+00:00",
+    "active_skill": "distinguish-exception-years",
+    "strategy_version": 0,
+    "action_id": "rework:M001",
+    "reason": "Checker identified a repairable extraction error: remove 1984 and 2014 from the annual-summary dates while preserving them only as exception-year context and retaining 1983 as the supported first-confirmation year."
+  },
+  {
+    "step": 8,
+    "time": "2026-12-19T11:53:04.302618+00:00",
+    "active_skill": "distinguish-exception-years",
+    "strategy_version": 0,
+    "action_id": "check:M001",
+    "reason": "The revised extraction now preserves 1984 and 2014 as exception years rather than bloom events; Checker should validate the event fields and year classifications before origin verification or auditing."
+  },
+  {
+    "step": 9,
+    "time": "2026-12-19T11:53:14.722031+00:00",
+    "active_skill": "distinguish-exception-years",
+    "strategy_version": 0,
+    "action_id": "use_skill:verify-natural-lake",
+    "reason": "The checked Biwa records still have unknown natural-lake status; activate the dedicated origin-verification workflow before independently locating and checking original identity evidence."
+  },
+  {
+    "step": 10,
+    "time": "2026-12-19T11:53:18.793872+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "find_origin:M001_0",
+    "reason": "The checked Lake Biwa event still lacks independent natural-origin evidence; locate an original identity source before auditing the event source."
+  },
+  {
+    "step": 11,
+    "time": "2026-12-19T11:53:36.256266+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "verify_origin:M001_0",
+    "reason": "The independent government report lead has been found but remains unverified; fetch and compare it with the checked event source to resolve Lake Biwa’s natural-origin status before auditing."
+  },
+  {
+    "step": 12,
+    "time": "2026-12-19T11:53:42.062708+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "audit:M001",
+    "reason": "M001 has passed checking but still requires its independent audit; completing that audit is the next mandatory evidence-quality step, while natural-origin verification remains unresolved after the byte-limit failure."
+  },
+  {
+    "step": 13,
+    "time": "2026-12-19T11:54:19.835455+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "coverage_audit",
+    "reason": "The event source is checked and audited, but the required independent coverage audit has not yet been performed; run it now to identify missed original-source leads or documented gaps without treating the oversized origin PDF as verified."
+  },
+  {
+    "step": 14,
+    "time": "2026-12-19T11:54:45.038452+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "adapt_strategy",
+    "reason": "Natural-origin verification failed only because the selected government PDF exceeded the byte limit; adapt retrieval toward a smaller original government page or narrowly scoped document before finishing with origin unresolved."
+  },
+  {
+    "step": 15,
+    "time": "2026-12-19T11:54:58.668970+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "adapt_strategy",
+    "reason": "Natural-origin verification remains unresolved because the authoritative PDF exceeded the byte limit; adapt retrieval to seek a smaller or page-bounded original before finishing.",
+    "strategy": {
+      "role": "retrieval",
+      "guidance": "For Lake Biwa natural-origin evidence, prioritize an authoritative HTML page or a smaller/page-specific government document explicitly identifying the lake and its tectonic or other natural formation; avoid resubmitting the oversized full PDF.",
+      "evidence": "verify_origin for M001_0 failed with 'Source exceeds byte limit', leaving natural_lake unknown despite ample remaining budget."
+    }
+  },
+  {
+    "step": 16,
+    "time": "2026-12-19T11:55:06.197923+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 1,
+    "action_id": "defer_lead:L002",
+    "reason": "L002 documents a separate 2024 bloom but does not resolve the outstanding natural-origin evidence gap; defer it to preserve the bounded source budget and avoid treating an uninspected audit lead as truth."
+  },
+  {
+    "step": 17,
+    "time": "2026-12-19T11:55:11.396193+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 1,
+    "action_id": "finish",
+    "reason": "The event source passed checking and audit, exception years were preserved as non-event chronology, and the remaining natural-origin proof is explicitly unresolved after the authoritative PDF exceeded the fetch limit; no origin-verification or lead-inspection action is currently available."
+  }
+]

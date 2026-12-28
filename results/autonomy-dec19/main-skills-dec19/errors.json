@@ -1,0 +1,7 @@
+[
+  {
+    "stage": "verify_origin",
+    "source_id": "M001_0",
+    "error": "Source exceeds byte limit"
+  }
+]

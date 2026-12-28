@@ -1,0 +1,111 @@
+{
+  "checked_date": "2026-12-19",
+  "status": "research_bootstrap_not_ingested",
+  "sources": [
+    {
+      "id": "Wang2026",
+      "title": "Bibliometric analysis of freshwater algal blooms (1907–2024): Progress in monitoring and management",
+      "doi": "10.1016/j.algal.2026.104558",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2211926426000433",
+      "scope": "18,661 publications, 1907–2024; HydroLAKES name matching associates 3,845 publications with approximately 300 lakes in >60 countries.",
+      "data_verification": "Publisher abstract/section snippets verified. Complete publication export, lake list and supplement not located; no claim they are publicly downloadable.",
+      "reuse": "Priority bibliography seed: retrieve lake-specific original studies and broaden lake names, local synonyms, topics and search terms.",
+      "limitations": "Bibliometric publications are not independent events; 18,661 is this search corpus, not all global bloom evidence. Name matching misses aliases/unnamed water bodies; includes inland waters beyond lakes.",
+      "priority": 1,
+      "evidence_class": "secondary_documentary_synthesis"
+    },
+    {
+      "id": "Soulignac2025",
+      "title": "A global overview of the impacts of phytoplankton blooms on lake and reservoir ecosystem services",
+      "doi": "10.1088/1748-9326/ae2696",
+      "url": "https://iopscience.iop.org/article/10.1088/1748-9326/ae2696",
+      "scope": "129 articles screened for extraction; final 48 impact studies, 24 lakes plus 33 reservoirs in 26 countries. Do not confuse these units.",
+      "data_verification": "Publisher-indexed methods/results and author institutional record verified. Paper explicitly references table S1 (articles), table S2 (water bodies), figure S1 (extraction questionnaire). Direct publisher PDF returned 403 here; supplementary files not downloaded or inspected.",
+      "reuse": "Most directly reusable documentary startup source: follow tables S1/S2 to originals; adapt five-part questionnaire and independent double extraction; citation snowballing.",
+      "limitations": "Impact-focused, not all blooms; geographic/reporting bias. Review does not supply event ground truth without original evidence verification.",
+      "priority": 1,
+      "evidence_class": "secondary_documentary_synthesis",
+      "additional_urls": [
+        "https://www.ufz.de/index.php?en=20939&pub_id=31964"
+      ]
+    },
+    {
+      "id": "Hou2022",
+      "title": "Global mapping reveals increase in lacustrine algal blooms over the past decade",
+      "doi": "10.1038/s41561-021-00887-x",
+      "url": "https://www.nature.com/articles/s41561-021-00887-x",
+      "scope": "1982–2019 Landsat; 248,243 freshwater lakes evaluated, 21,878 bloom-affected lakes. Public aggregate product describes maximum extent and occurrence, whole-period and decadal.",
+      "data_verification": "Author lab download page verified, linking OSF jz2e4 and lake.geodata.cn. Figshare API article 19401236 returned 200 and product metadata but empty files list; saved metadata locally. Alternative OSF archive not downloaded.",
+      "reuse": "Lake-name/geometry search seeds and geographic strata; identify under-covered candidate lakes, then independently seek documentary evidence.",
+      "limitations": "Satellite-derived aggregates, not documentary or independently human-confirmed event labels; no onset/end from decadal aggregates. Cannot use as independent truth for validating same imagery.",
+      "priority": 2,
+      "evidence_class": "remote_sensing_candidate_frame",
+      "additional_urls": [
+        "https://garslab.com/data/global-lake-algal-bloom/",
+        "https://osf.io/jz2e4/",
+        "https://api.figshare.com/v2/articles/19401236"
+      ]
+    },
+    {
+      "id": "Wang2025",
+      "title": "Global elevation of algal bloom frequency in large lakes over the past two decades",
+      "doi": "10.1093/nsr/nwaf011",
+      "url": "https://academic.oup.com/nsr/article/12/3/nwaf011/7951978",
+      "scope": "1,956 large freshwater lakes/reservoirs >50 km²; daily MODIS observations, 2003–2022.",
+      "data_verification": "Zenodo API 14799491 returned 200. Verified two files: Daily bloom frequency across 1,956 lakes from 2003 to 2022.xlsx (72,752,027 bytes), GLAKES_HydroLAKES_id.xlsx (118,712 bytes). Metadata saved. File contents not downloaded in this check. Archive has earlier title Algal blooms intensify in global large lakes over the past two decades; DOI matches final publication.",
+      "reuse": "Lake-ID crosswalk plus date-range hints for documentary retrieval; compare search coverage by lake/year; preserve satellite provenance.",
+      "limitations": "Remote-sensing-derived frequencies are not independent documentary events or exact duration labels; large-lake restriction and observation gaps.",
+      "priority": 2,
+      "evidence_class": "remote_sensing_candidate_frame",
+      "additional_urls": [
+        "https://zenodo.org/records/14799491",
+        "https://zenodo.org/api/records/14799491"
+      ]
+    },
+    {
+      "id": "Mantzouki2018",
+      "title": "A European Multi Lake Survey dataset of environmental variables, phytoplankton pigments and cyanotoxins",
+      "doi": "10.1038/sdata.2018.226",
+      "url": "https://www.nature.com/articles/sdata2018226",
+      "scope": "369 European lakes, summer 2015 snapshot survey, standardized in-situ nutrients/pigments/cyanotoxins.",
+      "data_verification": "Author institutional paper confirms EDI CSV EMLSdata_10Aug_afterRev_dateformated.csv; dataset DOI 10.6073/pasta/dabc352040fa58284f78883fa9debe37 verified in author institutional dataset record. EDI metadata endpoint returned 403 in this environment; CSV not downloaded.",
+      "reuse": "Independent field-sampling evidence pool with sample dates and measurements, useful for measurement validation and lake-name seeds; import under observation schema with analytical thresholds.",
+      "limitations": "One-time samples do not establish full bloom start/end, nor all 369 lakes as bloom-positive. Europe/productive-lake selection bias; detection thresholds must be explicit.",
+      "priority": 2,
+      "evidence_class": "field_observation_dataset",
+      "additional_urls": [
+        "https://pure.knaw.nl/portal/nl/datasets/the-european-multi-lake-survey-emls-dataset-of-physical-chemical-/",
+        "https://doi.org/10.6073/pasta/dabc352040fa58284f78883fa9debe37",
+        "https://dspace.stir.ac.uk/bitstream/1893/28264/1/MantzoukiEuropeanMultiLakeSurveydataset.pdf"
+      ]
+    },
+    {
+      "id": "Ho2019",
+      "title": "Widespread global increase in intense lake phytoplankton blooms since the 1980s",
+      "doi": "10.1038/s41586-019-1648-7",
+      "url": "https://www.nature.com/articles/s41586-019-1648-7",
+      "scope": "71 large lakes across 33 countries, 1984–2012 Landsat peak summertime bloom intensity.",
+      "data_verification": "Publisher Data availability statement specifies Supplementary Table 1 for lake trend estimates, pathway categories, drivers. Author GitHub Global_blooms repository public; warns historical GEE collection removal requires modification. Supplementary table not downloaded.",
+      "reuse": "Smaller manageable lake seed set plus cited historical case literature; use original documentary citations to reconstruct evidence.",
+      "limitations": "Remote-sensing trend analysis is not independent event ground truth. Method has published concerns about vegetation confounding and sparse observations; retain concern and reply when interpreting.",
+      "priority": 3,
+      "evidence_class": "remote_sensing_candidate_frame",
+      "additional_urls": [
+        "https://github.com/jeffcfho/Global_blooms",
+        "https://doi.org/10.1038/s41586-021-03254-3"
+      ]
+    }
+  ],
+  "count_warning": "Publication counts, lake counts, measurements, and events are distinct and cannot be added or substituted. None estimates all global documentary events.",
+  "recommended_startup_output": [
+    "review registry with DOI and actual access status",
+    "deduplicated original-paper candidates preserving review provenance",
+    "lake alias and HydroLAKES mapping candidates",
+    "coverage gaps and bounded Main tasks",
+    "original-evidence records only after extraction/checking/human verification"
+  ],
+  "exclusions": [
+    "HAEDAT marine sources excluded from freshwater lake evidence pool.",
+    "Satellite products retained as candidate frames, not independent ground truth."
+  ]
+}

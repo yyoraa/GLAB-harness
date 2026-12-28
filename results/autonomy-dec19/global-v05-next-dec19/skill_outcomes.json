@@ -1,0 +1,54 @@
+[
+  {
+    "event": "activated",
+    "name": "recover-source-leads",
+    "time": "2026-12-19T12:04:47.274913+00:00",
+    "reason": "A pending original government lead for Lake Biwa is already available; activate the lead-recovery workflow before inspecting and validating it.",
+    "calls_before": 1,
+    "errors_before": 0,
+    "candidates_before": 0,
+    "current_calls": 110,
+    "current_errors": 10,
+    "current_candidates": 8,
+    "comparison": "descriptive_only_not_causal_evaluation"
+  },
+  {
+    "event": "activated",
+    "name": "distinguish-exception-years",
+    "time": "2026-12-19T12:04:57.738591+00:00",
+    "reason": "The fetched Lake Biwa history source discusses bloom chronology, and prior Biwa work specifically confused no-bloom exception years with event years; activate the targeted extraction/checking workflow before extraction.",
+    "calls_before": 4,
+    "errors_before": 0,
+    "candidates_before": 0,
+    "current_calls": 110,
+    "current_errors": 10,
+    "current_candidates": 8,
+    "comparison": "descriptive_only_not_causal_evaluation"
+  },
+  {
+    "event": "activated",
+    "name": "verify-natural-lake",
+    "time": "2026-12-19T12:06:30.244523+00:00",
+    "reason": "Lake Biwa’s event evidence passed checking, but its natural-lake status remains unknown; activate the origin-verification workflow before auditing or linking the source.",
+    "calls_before": 13,
+    "errors_before": 0,
+    "candidates_before": 2,
+    "current_calls": 110,
+    "current_errors": 10,
+    "current_candidates": 8,
+    "comparison": "descriptive_only_not_causal_evaluation"
+  },
+  {
+    "event": "activated",
+    "name": "recover-source-leads",
+    "time": "2026-12-19T12:19:07.231991+00:00",
+    "reason": "Three admitted original leads remain pending after fetch failures from excessive length or HTTP access; activate the recovery workflow to pursue accessible, provenance-preserving inspection before adding more searches.",
+    "calls_before": 96,
+    "errors_before": 7,
+    "candidates_before": 7,
+    "current_calls": 110,
+    "current_errors": 10,
+    "current_candidates": 8,
+    "comparison": "descriptive_only_not_causal_evaluation"
+  }
+]

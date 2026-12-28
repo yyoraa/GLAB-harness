@@ -1,0 +1,13 @@
+{
+  "objective": "Re-use the previously Main-created skill library on this natural-lake documentary lead. Select the relevant existing skill and apply it before extraction; do not duplicate it. Then check, independently audit and resolve unknown natural origin if possible; on access failure choose an alternative source within the retry limit. Independently search for overlooked leads using collection_scope; defer any beyond the single-source budget with an explicit reason. All outputs remain candidates and no global completeness claim.",
+  "regions": [],
+  "sources": [],
+  "leads": [
+    {
+      "url": "https://www.pref.shiga.lg.jp/dk00/press-release/30184.html",
+      "title": "Shiga Prefecture Lake Biwa bloom report",
+      "relevance": "Earlier useful source withheld from search admission; requires original inspection and natural-origin proof."
+    }
+  ],
+  "collection_scope": "Independently search original evidence of algal blooms in natural lakes in Japan, all taxa and historical years. No HAEDAT, artificial lakes, reservoirs, rivers or marine waters."
+}

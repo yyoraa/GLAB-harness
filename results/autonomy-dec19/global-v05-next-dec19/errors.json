@@ -1,0 +1,61 @@
+[
+  {
+    "stage": "retrieval_review",
+    "task_id": "Q001",
+    "error": "Retrieval requires rework or human review",
+    "issues": [
+      "Aucune URL ni source gouvernementale originale n’a été trouvée; il est donc impossible de vérifier un lac naturel africain nommé, une occurrence datée ou une terminologie de prolifération algale.",
+      "La couverture est insuffisante: les deux requêtes ont produit zéro résultat exploitable. Reformuler les recherches avec des domaines gouvernementaux nationaux africains ciblés (plutôt que les motifs génériques site:gov.* / site:go.*) et des variantes françaises de «efflorescence», «fleur d’eau», «prolifération de cyanobactéries» et «bloom»."
+    ],
+    "resolved_by_revision": 1
+  },
+  {
+    "stage": "fetch",
+    "source_id": "M002",
+    "error": "Source too long; split with provenance"
+  },
+  {
+    "stage": "verify_origin",
+    "source_id": "M003_0",
+    "error": "Source exceeds byte limit"
+  },
+  {
+    "stage": "fetch",
+    "source_id": "M005",
+    "error": "HTTPError"
+  },
+  {
+    "stage": "verify_origin",
+    "source_id": "M006_0",
+    "error": "URLError"
+  },
+  {
+    "stage": "verify_origin",
+    "source_id": "M006_0",
+    "error": "Origin source too long"
+  },
+  {
+    "stage": "fetch",
+    "source_id": "M007",
+    "error": "Source exceeds byte limit"
+  },
+  {
+    "stage": "retrieval_review",
+    "task_id": "Q003",
+    "error": "Retrieval requires rework or human review",
+    "issues": [
+      "The result does not establish laboratory confirmation: the summary describes confirmation using on-site microscopy and toxin test strips, which may be field testing rather than laboratory analysis.",
+      "The occurrence year is unresolved; September 16 alone is insufficient for the required explicit date or year until original-page metadata is inspected.",
+      "The search-result summary is only a retrieval lead and must not be treated as verified event evidence."
+    ]
+  },
+  {
+    "stage": "check",
+    "source_id": "M008",
+    "error": "Conservative token budget exhausted"
+  },
+  {
+    "stage": "main",
+    "error": "Conservative token budget exhausted"
+  }
+]

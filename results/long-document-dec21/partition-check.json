@@ -1,0 +1,60 @@
+{
+  "source": "previous_M005 preserved PDF text",
+  "text_chars": 462746,
+  "sha256": "50c384b989082c7f7290eb8f4ffaefc3c2620538851677234dfde34a24b9f7c5",
+  "chunks": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 90000,
+      "page_start": 1,
+      "page_end": 55,
+      "text_sha256": "541a8edd4f2f6430dbeebe36fd1b92a39b2d3964c07c9ace5a9e4adfdd1e5aae"
+    },
+    {
+      "index": 2,
+      "start": 89000,
+      "end": 179000,
+      "page_start": 55,
+      "page_end": 96,
+      "text_sha256": "6be4689b3682733bd9d9c81f06e82fc437fdd5bd82a26ad48769ec9933f966ed"
+    },
+    {
+      "index": 3,
+      "start": 178000,
+      "end": 268000,
+      "page_start": 96,
+      "page_end": 114,
+      "text_sha256": "efade5b1c2db06c4f302d36ffd10fe9daa670f01a48a8c22142505e934da535e"
+    },
+    {
+      "index": 4,
+      "start": 267000,
+      "end": 357000,
+      "page_start": 114,
+      "page_end": 162,
+      "text_sha256": "bacc05141d440239aa3d6feb5db60f6fba3e9783d7e4fbad76446434577f6688"
+    },
+    {
+      "index": 5,
+      "start": 356000,
+      "end": 446000,
+      "page_start": 162,
+      "page_end": 188,
+      "text_sha256": "04637ebdd44d7beddd9eafe5e2203fcd469e47e313d10ab9ce0247224fa1ad48"
+    },
+    {
+      "index": 6,
+      "start": 445000,
+      "end": 462746,
+      "page_start": 188,
+      "page_end": 192,
+      "text_sha256": "833f8e9faad82891006bb5edb34264f16040a163b3bb84c420c81acacc8221a3"
+    }
+  ],
+  "lossless_reconstruction": true,
+  "maximum_window_chars": 90000,
+  "model_calls": 0,
+  "semantic_extraction_tested": false,
+  "cross_chunk_review_required": true
+}

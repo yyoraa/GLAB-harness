@@ -1,0 +1,8 @@
+{
+  "model": "gpt-5.6-sol",
+  "reasoning_effort": "medium",
+  "calls": 1,
+  "actual_reported_tokens": 386160,
+  "stage": "literature_only",
+  "human_verified": false
+}

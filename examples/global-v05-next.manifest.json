@@ -1,0 +1,20 @@
+{
+  "objective": "Global NATURAL LAKE algal bloom documentary evidence, all taxa and all historical years, using government records, primary papers and reliable local news. Exclude reservoirs, artificial ponds, rivers, marine waters and HAEDAT. Separate events, monitoring summaries, inaccessible leads and exclusions. Do not substitute publication dates for occurrence dates or infer bloom from chlorophyll alone. Continue collection with Main owning planning, independent coverage search, lead recovery, natural-origin checks, feedback-driven adaptation and skill creation. Use loaded skills where relevant. This is a bounded eight-source batch, not global completion. Prior runs often lost useful partial coverage at retrieval checks and failed on oversized PDFs: retain useful leads, prefer accessible originals, and use available alternative-origin searches when needed. Avoid re-extracting the exact already-read URLs below unless necessary to resolve a specific failure; they are not human-verified. Previously read URLs: ['https://eventoscientificos.ifsc.edu.br/index.php/sepei/sepei2014/paper/download/689/637#page=1', 'https://mongabay.co.id/2022/02/09/danau-lindu-kini-tak-seperti-dulu/', 'https://portal.sma.gob.cl/index.php/reforzamiento-de-la-fiscalizacion-sma-establece-plan-preventivo-ante-posibles-contingencias-por-bloom-algal-en-el-lago-villarrica/', 'https://refubium.fu-berlin.de/bitstream/handle/fub188/12440/08_chapter8.pdf', 'https://www.firi.go.ug/Microalgae/project.html', 'https://www.gonghe.gov.cn/lnb/zjgh1/stgh1__zjgh/stgh/content_1013646847', 'https://www.lberi.jp/read/publications/news/no40_shitenronten', 'https://www.lfu.bayern.de/wasser/gewaesserkundlicher_jahresbericht_2024/seen/gewaesserqualitaet/index.htm', 'https://www.nies.go.jp/pr/news-and-updates/2018/20180531/20180531.html', 'https://www.pref.shiga.lg.jp/dk00/press-release/30184.html', 'https://www.usgs.gov/programs/environmental-health-program/science/cyanobacteria-2016-lake-okeechobee-harmful-algal', 'https://www.zh.ch/de/gesundheit/lebensmittel-gebrauchsgegenstaende/gebrauchsgegenstaende/bade-duschwasser/blaualgen.html']",
+  "regions": [
+    "Asia",
+    "Europe",
+    "Africa",
+    "North America",
+    "South America",
+    "Oceania"
+  ],
+  "sources": [],
+  "collection_scope": "Global NATURAL LAKE algal bloom documentary evidence, all taxa and all historical years, using government records, primary papers and reliable local news. Exclude reservoirs, artificial ponds, rivers, marine waters and HAEDAT. Separate events, monitoring summaries, inaccessible leads and exclusions. Do not substitute publication dates for occurrence dates or infer bloom from chlorophyll alone.",
+  "leads": [
+    {
+      "url": "https://www.kkr.mlit.go.jp/biwako/aquabiwa/aqua/env-plankton.html",
+      "title": "MLIT Lake Biwa plankton history",
+      "relevance": "Independent audit found this original lead; previous one-source pilot deferred it. Not verified event truth."
+    }
+  ]
+}

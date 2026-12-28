@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "glab-harness"
+version = "0.6.5"
+description = "Evidence-grounded multi-agent lake bloom reconstruction"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+glab = "glab.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["glab*"]

@@ -1,0 +1,98 @@
+[
+  {
+    "step": 1,
+    "time": "2026-12-19T11:54:26.313839+00:00",
+    "active_skill": null,
+    "strategy_version": 0,
+    "action_id": "use_skill:recover-source-leads",
+    "reason": "Activate the existing lead-recovery workflow before inspecting the pending Lake Biwa source, as required, without duplicating the skill."
+  },
+  {
+    "step": 2,
+    "time": "2026-12-19T11:54:29.380388+00:00",
+    "active_skill": "recover-source-leads",
+    "strategy_version": 0,
+    "action_id": "inspect_lead:L001",
+    "reason": "The required recover-source-leads skill is already active, so inspect the pending original Shiga Prefecture lead before extraction; natural-origin verification and independent coverage auditing can follow."
+  },
+  {
+    "step": 3,
+    "time": "2026-12-19T11:54:34.506468+00:00",
+    "active_skill": "recover-source-leads",
+    "strategy_version": 0,
+    "action_id": "fetch:M001",
+    "reason": "The relevant recover-source-leads skill is already active, so fetch the admitted Shiga Prefecture original before extraction and checking."
+  },
+  {
+    "step": 4,
+    "time": "2026-12-19T11:54:40.256059+00:00",
+    "active_skill": "recover-source-leads",
+    "strategy_version": 0,
+    "action_id": "extract:M001",
+    "reason": "The lead-recovery skill is already active and the original prefectural source was fetched successfully, so extraction is the next required step before checking, origin verification, and independent audit."
+  },
+  {
+    "step": 5,
+    "time": "2026-12-19T11:55:18.418116+00:00",
+    "active_skill": "recover-source-leads",
+    "strategy_version": 0,
+    "action_id": "check:M001",
+    "reason": "The Lake Biwa source has been extracted but not yet checked; validate its event dates, exception-year handling, localized extent, and unresolved natural-origin status before auditing or origin verification."
+  },
+  {
+    "step": 6,
+    "time": "2026-12-19T11:55:30.409723+00:00",
+    "active_skill": "recover-source-leads",
+    "strategy_version": 0,
+    "action_id": "use_skill:verify-natural-lake",
+    "reason": "The checked Lake Biwa records still have unknown natural origin; activate the existing verification workflow before initiating independent origin research."
+  },
+  {
+    "step": 7,
+    "time": "2026-12-19T11:55:33.793786+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "find_origin:M001_0",
+    "reason": "Lake Biwa’s natural origin remains unknown after the event source passed checking; initiate an independent origin search under the active verification skill before auditing."
+  },
+  {
+    "step": 8,
+    "time": "2026-12-19T11:55:49.567089+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "verify_origin:M001_0",
+    "reason": "The independent origin search found an official Shiga Prefecture source describing Lake Biwa’s geological formation; verify it against the bloom source to resolve natural-lake identity before the required audit."
+  },
+  {
+    "step": 9,
+    "time": "2026-12-19T11:56:05.448538+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "audit:M001",
+    "reason": "M001 has passed extraction and checking, and its natural-origin evidence has independently passed verification; the required source audit is now the next unresolved gate."
+  },
+  {
+    "step": 10,
+    "time": "2026-12-19T11:56:52.488268+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "coverage_audit",
+    "reason": "The source, extraction, checker review, audit, and natural-origin verification are complete, but no independent coverage search has yet tested for overlooked leads as required."
+  },
+  {
+    "step": 11,
+    "time": "2026-12-19T11:57:09.227813+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "defer_lead:L002",
+    "reason": "The single-source budget is already satisfied by the checked, audited, and origin-verified M001 record; defer L002 as a useful historical lead requiring separate original-observation inspection."
+  },
+  {
+    "step": 12,
+    "time": "2026-12-19T11:57:13.046624+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "finish",
+    "reason": "The single admitted source is extracted, checker-passed, independently audited, and supported by checked natural-origin evidence; the additional historical lead is explicitly deferred beyond the single-source budget, with remaining uncertainties preserved."
+  }
+]

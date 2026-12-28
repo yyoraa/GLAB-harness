@@ -1,0 +1,12 @@
+{
+  "objective": "请联网检索并整理全球自然湖泊的水华事件数据，建立尽可能全面、可追溯的事件数据库。目标是收集检索范围内所有符合条件的记录，不是挑选代表案例；不限定湖泊数量、事件数量、国家或年份。\n\n水华包括蓝藻水华和其他藻类水华，不限于有毒或有害水华。只收集自然湖泊，排除海洋、河流、水库和人工景观水体。\n\n请系统检索科学论文、政府及监测机构公告和可靠新闻，按国家/地区、湖泊及历史年份逐步扩展，并使用多语言关键词补充检索。不要只搜索知名湖泊，也不要达到某个条数后就停止。\n\n输出可导出为Excel的表格，每行对应一个候选水华事件，包含：\n\n事件编号｜湖泊名称（中英文或当地名称）｜国家/地区｜发生时间及其精度｜具体湖区｜水华类型或藻类｜事件简述｜原文报告的水华面积、持续时间、浓度或影响（如有，保留单位）｜来源标题｜发布日期｜来源链接｜支持该事件的简短原文摘录及位置｜待核实问题｜核验状态。\n\n要求：\n\n1. 阅读实际来源正文后填写，优先使用论文和政府资料。无法访问正文的线索单独列出，不混入事件主表。\n\n2. 区分事件发生时间、采样时间、公告时间和文章发布日期。未提供的信息填“未知”，不要推测，也不要把一次采样解释为完整事件持续时间。\n\n3. 同一事件的重复报道合并，并保留所有来源。不同湖泊或明确不同时间的事件分别记录；无法判断是否属于同一事件时，注明“待归并”。只有年度汇总而不能区分具体事件的资料，另列监测汇总表。\n\n4. 来源须明确描述发生水华，不能仅凭叶绿素浓度高就判定。藻种、毒性、面积及成因等信息仅在原文支持时填写。\n\n5. 不从HAEDAT复制事件。所有事件均标为“候选，待人工核验”。\n\n6. 不为增加条数编造记录，不把“未检索到”解释为“没有发生”。\n\n如果一次无法完成，请分批输出并连续编号，同时维护累计表和检索进度。每批说明已检索的地区、时间范围、来源平台与关键词，列出待继续检索范围，以及未纳入记录及其原因。不能仅凭完成一批就宣称已收集全球全部水华事件。\n\n如果当前无法联网，请直接说明，不要凭记忆生成表格。\n\nThis is a resumable first global coverage batch, not an exhaustive result. Search all six listed regions without a year restriction; prefer original paper/government HTML, include local-language queries, record exact query time ranges and country gaps. Use literature_scout_report leads. Avoid repeating 2023 Tefe/Coari and LoughNeagh already piloted unless supplying a new original source. Seek explicit natural-lake identity, readable original text and bloom-occurrence evidence. Choose at most two complementary tasks per region within the run budget; prioritize geographic breadth before repeated popular lakes. When budget ends, report unexplored areas; never declare global completeness.",
+  "regions": [
+    "Asia",
+    "Europe",
+    "Africa",
+    "North America",
+    "South America",
+    "Oceania"
+  ],
+  "sources": []
+}

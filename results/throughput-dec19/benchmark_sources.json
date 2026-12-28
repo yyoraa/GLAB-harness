@@ -1,0 +1,27 @@
+{
+  "objective": "Process only the three supplied original-source snapshots for algal-bloom records. Complete extraction, checks and required independent audits. Resolve disagreements with at most one rework or escalate. Do not search new sources, investigate lake origins or add skills in this bounded source-processing benchmark. Use complete source workflows when available. Preserve annual summaries and uncertain natural origin separately; no human verification.",
+  "regions": [],
+  "sources": [
+    {
+      "id": "M001",
+      "url": "https://www.kkr.mlit.go.jp/biwako/aquabiwa/aqua/env-plankton.html",
+      "title": "MLIT Lake Biwa plankton history",
+      "snapshot_sha256": "faff3123a7517ed982acd8d63632285506e1b31b3200862e0856c455f74d8e2a",
+      "snapshot_bytes": 2656
+    },
+    {
+      "id": "M003",
+      "url": "https://www.argentina.gob.ar/noticias/crecimiento-masivo-de-algas-microscopicas-en-el-parque-nacional-laguna-blanca",
+      "title": "Crecimiento masivo de algas microscópicas en el Parque Nacional Laguna Blanca",
+      "snapshot_sha256": "f15c8247a5705e3be49178b589739c28e4a57feedc683a377e92249adaf45da6",
+      "snapshot_bytes": 3489
+    },
+    {
+      "id": "M006",
+      "url": "https://www.gov.pl/web/wios-gdansk/zakwit-sinic-na-jeziorze-studzieniczno-w-gminie-miastko",
+      "title": "Zakwit sinic na jeziorze Studzieniczno w gminie Miastko",
+      "snapshot_sha256": "bc29aafe8a838c389a71daf6adcfed1fb45aaef5f3f209dcc41c387f41680004",
+      "snapshot_bytes": 4081
+    }
+  ]
+}

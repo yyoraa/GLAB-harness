@@ -1,0 +1,687 @@
+{
+  "model": "gpt-5.6-sol",
+  "reasoning_effort": "medium",
+  "manifest_hash": "24cda29536ab051ea143c9b2873641febcaa3f2b79c4c758254541ecad949531",
+  "wall_seconds": 274.902488,
+  "calls": 43,
+  "main_steps": 10,
+  "actual_tokens": 537522,
+  "main_request_bytes": 233421,
+  "role_calls": {
+    "main": 10,
+    "extractor": 12,
+    "checker": 12,
+    "auditor": 8,
+    "linker": 1
+  },
+  "complete": false,
+  "errors": [
+    {
+      "stage": "audit",
+      "source_id": "M001",
+      "error": "Unsupported audit records"
+    }
+  ],
+  "source_states": {
+    "M001": {
+      "stage": "resolved",
+      "failed": false,
+      "audit_done": true,
+      "reworks": 1,
+      "escalated": true,
+      "hard_errors": [
+        "lake: missing verbatim evidence",
+        "waterbody_type: missing verbatim evidence"
+      ]
+    },
+    "M003": {
+      "stage": "resolved",
+      "failed": false,
+      "audit_done": true,
+      "reworks": 1,
+      "escalated": false,
+      "hard_errors": []
+    },
+    "W004": {
+      "stage": "resolved",
+      "failed": false,
+      "audit_done": true,
+      "reworks": 1,
+      "escalated": false,
+      "hard_errors": []
+    },
+    "M006": {
+      "stage": "resolved",
+      "failed": false,
+      "audit_done": true,
+      "reworks": 1,
+      "escalated": false,
+      "hard_errors": []
+    },
+    "M008": {
+      "stage": "resolved",
+      "failed": false,
+      "audit_done": true,
+      "reworks": 1,
+      "escalated": false,
+      "hard_errors": []
+    },
+    "S05": {
+      "stage": "resolved",
+      "failed": false,
+      "audit_done": true,
+      "reworks": 1,
+      "escalated": true,
+      "hard_errors": []
+    }
+  },
+  "records": [
+    {
+      "source_id": "M001",
+      "lake": "Lake Biwa",
+      "kind": "bloom_event",
+      "dates": [
+        {
+          "value": "1977",
+          "role": "occurrence",
+          "boundary": "start"
+        }
+      ],
+      "status": "blocked",
+      "validation_errors": [
+        "lake: missing verbatim evidence",
+        "waterbody_type: missing verbatim evidence"
+      ],
+      "human_verified": false
+    },
+    {
+      "source_id": "M003",
+      "lake": "Laguna Blanca",
+      "kind": "bloom_event",
+      "dates": [
+        {
+          "value": "2024-03",
+          "role": "occurrence",
+          "boundary": "start"
+        },
+        {
+          "value": "2024-03-08",
+          "role": "publication",
+          "boundary": "point"
+        }
+      ],
+      "status": "candidate",
+      "validation_errors": [],
+      "human_verified": false
+    },
+    {
+      "source_id": "M003",
+      "lake": "Laguna Blanca",
+      "kind": "bloom_event",
+      "dates": [
+        {
+          "value": "2023-05",
+          "role": "occurrence",
+          "boundary": "unspecified"
+        },
+        {
+          "value": "2024-03-08",
+          "role": "publication",
+          "boundary": "point"
+        }
+      ],
+      "status": "candidate",
+      "validation_errors": [],
+      "human_verified": false
+    },
+    {
+      "source_id": "W004",
+      "lake": "Lake Tutira",
+      "kind": "bloom_event",
+      "dates": [
+        {
+          "value": "2016-01-18",
+          "role": "publication",
+          "boundary": "point"
+        }
+      ],
+      "status": "candidate",
+      "validation_errors": [],
+      "human_verified": false
+    },
+    {
+      "source_id": "W004",
+      "lake": "Lake Tutira",
+      "kind": "bloom_event",
+      "dates": [
+        {
+          "value": "2016-01-18",
+          "role": "publication",
+          "boundary": "point"
+        }
+      ],
+      "status": "candidate",
+      "validation_errors": [],
+      "human_verified": false
+    },
+    {
+      "source_id": "M006",
+      "lake": "Studzieniczno",
+      "kind": "bloom_event",
+      "dates": [
+        {
+          "value": "2022-11-08",
+          "role": "publication",
+          "boundary": "point"
+        }
+      ],
+      "status": "candidate",
+      "validation_errors": [],
+      "human_verified": false
+    },
+    {
+      "source_id": "M008",
+      "lake": "Green Lake",
+      "kind": "bloom_event",
+      "dates": [],
+      "status": "candidate",
+      "validation_errors": [],
+      "human_verified": false
+    },
+    {
+      "source_id": "S05",
+      "lake": "Lake Atitlán",
+      "kind": "bloom_event",
+      "dates": [
+        {
+          "value": "2009-10",
+          "role": "occurrence",
+          "boundary": "unspecified"
+        },
+        {
+          "value": "2009-11",
+          "role": "occurrence",
+          "boundary": "unspecified"
+        },
+        {
+          "value": "2009-11-22",
+          "role": "unknown",
+          "boundary": "point"
+        },
+        {
+          "value": "2009-11-28",
+          "role": "publication",
+          "boundary": "point"
+        }
+      ],
+      "status": "needs_review",
+      "validation_errors": [],
+      "human_verified": false
+    }
+  ],
+  "audits": [
+    {
+      "source_id": "M003",
+      "version": 1,
+      "disagrees": true
+    },
+    {
+      "source_id": "W004",
+      "version": 1,
+      "disagrees": true
+    },
+    {
+      "source_id": "M006",
+      "version": 2,
+      "disagrees": false
+    },
+    {
+      "source_id": "W004",
+      "version": 2,
+      "disagrees": false
+    },
+    {
+      "source_id": "M003",
+      "version": 2,
+      "disagrees": false
+    },
+    {
+      "source_id": "S05",
+      "version": 2,
+      "disagrees": true
+    },
+    {
+      "source_id": "M008",
+      "version": 2,
+      "disagrees": false
+    },
+    {
+      "source_id": "M001",
+      "error": "Unsupported audit records"
+    }
+  ],
+  "workflow_batches": [
+    {
+      "time": "2026-12-19T13:31:44.645674+00:00",
+      "tool": "process_sources",
+      "source_ids": [
+        "M001",
+        "M003",
+        "W004",
+        "M006",
+        "M008",
+        "S05"
+      ],
+      "results": [
+        {
+          "source_id": "M001",
+          "started_at": "2026-12-19T13:30:45.335196+00:00",
+          "finished_at": "2026-12-19T13:31:21.600295+00:00",
+          "steps": [
+            "fetch",
+            "extract",
+            "check"
+          ],
+          "stage": "needs_decision",
+          "failed": false
+        },
+        {
+          "source_id": "M003",
+          "started_at": "2026-12-19T13:30:45.335407+00:00",
+          "finished_at": "2026-12-19T13:31:39.654816+00:00",
+          "steps": [
+            "fetch",
+            "extract",
+            "check",
+            "audit"
+          ],
+          "stage": "needs_decision",
+          "failed": false
+        },
+        {
+          "source_id": "W004",
+          "started_at": "2026-12-19T13:30:45.335504+00:00",
+          "finished_at": "2026-12-19T13:31:44.645413+00:00",
+          "steps": [
+            "fetch",
+            "extract",
+            "check",
+            "audit"
+          ],
+          "stage": "needs_decision",
+          "failed": false
+        },
+        {
+          "source_id": "M006",
+          "started_at": "2026-12-19T13:30:45.335745+00:00",
+          "finished_at": "2026-12-19T13:31:06.264204+00:00",
+          "steps": [
+            "fetch",
+            "extract",
+            "check"
+          ],
+          "stage": "needs_decision",
+          "failed": false
+        },
+        {
+          "source_id": "M008",
+          "started_at": "2026-12-19T13:30:45.335871+00:00",
+          "finished_at": "2026-12-19T13:31:09.803720+00:00",
+          "steps": [
+            "fetch",
+            "extract",
+            "check"
+          ],
+          "stage": "needs_decision",
+          "failed": false
+        },
+        {
+          "source_id": "S05",
+          "started_at": "2026-12-19T13:30:45.336067+00:00",
+          "finished_at": "2026-12-19T13:31:13.074642+00:00",
+          "steps": [
+            "fetch",
+            "extract",
+            "check"
+          ],
+          "stage": "needs_decision",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "time": "2026-12-19T13:32:44.583816+00:00",
+      "tool": "rework_sources",
+      "source_ids": [
+        "M001",
+        "M003",
+        "W004",
+        "M006",
+        "S05"
+      ],
+      "results": [
+        {
+          "source_id": "M001",
+          "started_at": "2026-12-19T13:31:50.906425+00:00",
+          "finished_at": "2026-12-19T13:32:20.167341+00:00",
+          "steps": [
+            "rework",
+            "check"
+          ],
+          "stage": "needs_decision",
+          "failed": false
+        },
+        {
+          "source_id": "M003",
+          "started_at": "2026-12-19T13:31:50.906550+00:00",
+          "finished_at": "2026-12-19T13:32:44.583568+00:00",
+          "steps": [
+            "rework",
+            "check",
+            "audit"
+          ],
+          "stage": "resolved",
+          "failed": false
+        },
+        {
+          "source_id": "W004",
+          "started_at": "2026-12-19T13:31:50.906635+00:00",
+          "finished_at": "2026-12-19T13:32:32.327665+00:00",
+          "steps": [
+            "rework",
+            "check",
+            "audit"
+          ],
+          "stage": "resolved",
+          "failed": false
+        },
+        {
+          "source_id": "M006",
+          "started_at": "2026-12-19T13:31:50.906748+00:00",
+          "finished_at": "2026-12-19T13:32:24.872096+00:00",
+          "steps": [
+            "rework",
+            "check",
+            "audit"
+          ],
+          "stage": "resolved",
+          "failed": false
+        },
+        {
+          "source_id": "S05",
+          "started_at": "2026-12-19T13:31:50.906949+00:00",
+          "finished_at": "2026-12-19T13:32:10.572033+00:00",
+          "steps": [
+            "rework",
+            "check"
+          ],
+          "stage": "needs_decision",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "time": "2026-12-19T13:34:07.413764+00:00",
+      "tool": "rework_sources",
+      "source_ids": [
+        "M008"
+      ],
+      "results": [
+        {
+          "source_id": "M008",
+          "started_at": "2026-12-19T13:33:27.077907+00:00",
+          "finished_at": "2026-12-19T13:34:07.413651+00:00",
+          "steps": [
+            "rework",
+            "check",
+            "audit"
+          ],
+          "stage": "resolved",
+          "failed": false
+        }
+      ]
+    },
+    {
+      "time": "2026-12-19T13:35:02.065145+00:00",
+      "tool": "process_sources",
+      "source_ids": [
+        "M001"
+      ],
+      "results": [
+        {
+          "source_id": "M001",
+          "started_at": "2026-12-19T13:34:22.334881+00:00",
+          "finished_at": "2026-12-19T13:35:02.065075+00:00",
+          "steps": [
+            "audit"
+          ],
+          "stage": "resolved",
+          "failed": false
+        }
+      ]
+    }
+  ],
+  "human_verified_events": 0,
+  "model_transport_errors": [],
+  "maximum_workflow_batch": 6,
+  "note": "Single six-source capacity/stability run; no matched six-source three-worker control; no claim of doubled realized speed or quality equivalence.",
+  "peak_overlapping_request_response_intervals": 6,
+  "concurrency_measurement": "Peak overlap of local request-file and response-file nanosecond modification times; trace elapsed_seconds is rounded and is not used for peak counting.",
+  "call_intervals": [
+    {
+      "call": "0001-main",
+      "request_mtime_ns": 1797687041314398925,
+      "response_mtime_ns": 1797687045333424435
+    },
+    {
+      "call": "0002-extractor",
+      "request_mtime_ns": 1797687045337424460,
+      "response_mtime_ns": 1797687067955567328
+    },
+    {
+      "call": "0003-extractor",
+      "request_mtime_ns": 1797687045337424460,
+      "response_mtime_ns": 1797687072843598051
+    },
+    {
+      "call": "0004-extractor",
+      "request_mtime_ns": 1797687045338424467,
+      "response_mtime_ns": 1797687075801616618
+    },
+    {
+      "call": "0005-extractor",
+      "request_mtime_ns": 1797687045339424473,
+      "response_mtime_ns": 1797687063642540174
+    },
+    {
+      "call": "0006-extractor",
+      "request_mtime_ns": 1797687045339424473,
+      "response_mtime_ns": 1797687058100505222
+    },
+    {
+      "call": "0007-extractor",
+      "request_mtime_ns": 1797687045340424479,
+      "response_mtime_ns": 1797687065963554792
+    },
+    {
+      "call": "0008-checker",
+      "request_mtime_ns": 1797687058100505222,
+      "response_mtime_ns": 1797687069802578943
+    },
+    {
+      "call": "0009-checker",
+      "request_mtime_ns": 1797687063642540174,
+      "response_mtime_ns": 1797687066262556674
+    },
+    {
+      "call": "0010-checker",
+      "request_mtime_ns": 1797687065963554792,
+      "response_mtime_ns": 1797687073073599495
+    },
+    {
+      "call": "0011-checker",
+      "request_mtime_ns": 1797687067956567334,
+      "response_mtime_ns": 1797687073121599797
+    },
+    {
+      "call": "0012-checker",
+      "request_mtime_ns": 1797687072843598051,
+      "response_mtime_ns": 1797687081598652949
+    },
+    {
+      "call": "0013-auditor",
+      "request_mtime_ns": 1797687073121599797,
+      "response_mtime_ns": 1797687099653765638
+    },
+    {
+      "call": "0014-checker",
+      "request_mtime_ns": 1797687075801616618,
+      "response_mtime_ns": 1797687082747660141
+    },
+    {
+      "call": "0015-auditor",
+      "request_mtime_ns": 1797687082748660147,
+      "response_mtime_ns": 1797687104643796661
+    },
+    {
+      "call": "0016-main",
+      "request_mtime_ns": 1797687104652796717,
+      "response_mtime_ns": 1797687110904835512
+    },
+    {
+      "call": "0017-extractor",
+      "request_mtime_ns": 1797687110905835519,
+      "response_mtime_ns": 1797687130500956597
+    },
+    {
+      "call": "0018-extractor",
+      "request_mtime_ns": 1797687110906835525,
+      "response_mtime_ns": 1797687130637957441
+    },
+    {
+      "call": "0019-extractor",
+      "request_mtime_ns": 1797687110906835525,
+      "response_mtime_ns": 1797687126611932628
+    },
+    {
+      "call": "0020-extractor",
+      "request_mtime_ns": 1797687110907835531,
+      "response_mtime_ns": 1797687126252930414
+    },
+    {
+      "call": "0021-extractor",
+      "request_mtime_ns": 1797687110908835537,
+      "response_mtime_ns": 1797687124714920925
+    },
+    {
+      "call": "0022-checker",
+      "request_mtime_ns": 1797687124715920931,
+      "response_mtime_ns": 1797687130570957028
+    },
+    {
+      "call": "0023-checker",
+      "request_mtime_ns": 1797687126253930420,
+      "response_mtime_ns": 1797687130570957028
+    },
+    {
+      "call": "0024-checker",
+      "request_mtime_ns": 1797687126612932634,
+      "response_mtime_ns": 1797687131055960015
+    },
+    {
+      "call": "0025-checker",
+      "request_mtime_ns": 1797687130500956597,
+      "response_mtime_ns": 1797687140166016036
+    },
+    {
+      "call": "0026-auditor",
+      "request_mtime_ns": 1797687130570957028,
+      "response_mtime_ns": 1797687144871044906
+    },
+    {
+      "call": "0027-checker",
+      "request_mtime_ns": 1797687130637957441,
+      "response_mtime_ns": 1797687144458042373
+    },
+    {
+      "call": "0028-auditor",
+      "request_mtime_ns": 1797687131056960021,
+      "response_mtime_ns": 1797687152327090568
+    },
+    {
+      "call": "0029-auditor",
+      "request_mtime_ns": 1797687144459042379,
+      "response_mtime_ns": 1797687164583165400
+    },
+    {
+      "call": "0030-main",
+      "request_mtime_ns": 1797687164591165449,
+      "response_mtime_ns": 1797687169870197594
+    },
+    {
+      "call": "0031-main",
+      "request_mtime_ns": 1797687169877197637,
+      "response_mtime_ns": 1797687174692226913
+    },
+    {
+      "call": "0032-auditor",
+      "request_mtime_ns": 1797687174692226913,
+      "response_mtime_ns": 1797687200776384787
+    },
+    {
+      "call": "0033-main",
+      "request_mtime_ns": 1797687200785384841,
+      "response_mtime_ns": 1797687207076422740
+    },
+    {
+      "call": "0034-extractor",
+      "request_mtime_ns": 1797687207077422746,
+      "response_mtime_ns": 1797687219816499283
+    },
+    {
+      "call": "0035-checker",
+      "request_mtime_ns": 1797687219816499283,
+      "response_mtime_ns": 1797687232344574290
+    },
+    {
+      "call": "0036-auditor",
+      "request_mtime_ns": 1797687232344574290,
+      "response_mtime_ns": 1797687247412664169
+    },
+    {
+      "call": "0037-main",
+      "request_mtime_ns": 1797687247420664217,
+      "response_mtime_ns": 1797687253759701920
+    },
+    {
+      "call": "0038-main",
+      "request_mtime_ns": 1797687253771701992,
+      "response_mtime_ns": 1797687257268722765
+    },
+    {
+      "call": "0039-main",
+      "request_mtime_ns": 1797687257276722812,
+      "response_mtime_ns": 1797687262333752819
+    },
+    {
+      "call": "0040-auditor",
+      "request_mtime_ns": 1797687262333752819,
+      "response_mtime_ns": 1797687302063987234
+    },
+    {
+      "call": "0041-main",
+      "request_mtime_ns": 1797687302072987287,
+      "response_mtime_ns": 1797687306112010989
+    },
+    {
+      "call": "0042-linker",
+      "request_mtime_ns": 1797687306113010995,
+      "response_mtime_ns": 1797687310714037968
+    },
+    {
+      "call": "0043-main",
+      "request_mtime_ns": 1797687310722038015,
+      "response_mtime_ns": 1797687316205070121
+    }
+  ]
+}

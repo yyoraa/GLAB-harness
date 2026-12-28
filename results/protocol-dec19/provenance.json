@@ -1,0 +1,9 @@
+{
+  "local_commit": "11d00e6",
+  "remote_verified": false,
+  "remote_check": "git pull failed: login unavailable",
+  "files": {
+    "paper.tex": "85820373af2900eb7aee7eec7be2e4b56c749ecdd14965e31eb0a1ff77f5f7c6",
+    "sources/collection-prompt.txt": "733c728ddb56a852c6f7ddef6cd2e3504500710b082a3d4beea71f40db77aa2a"
+  }
+}

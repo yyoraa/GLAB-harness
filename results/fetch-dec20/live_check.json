@@ -1,0 +1,13 @@
+{
+  "id": "previous_M005",
+  "url": "https://www.waimakariri.govt.nz/__data/assets/pdf_file/0024/142773/Agenda-CWMS-Water-Zone-Committee-2-October-2023.pdf#page=106",
+  "download_bytes": 15808425,
+  "fetch_attempts": 1,
+  "raw_sha256": "59ea59dad8beb254779d84599d88a640bd1d3f566b84ef9b9fbf04d83f0a6664",
+  "text_sha256": "50c384b989082c7f7290eb8f4ffaefc3c2620538851677234dfde34a24b9f7c5",
+  "fetched_at": "2026-12-20T13:28:31.634536+00:00",
+  "text_chars": 462746,
+  "within_90000_char_limit": false,
+  "status": "downloaded_not_extracted",
+  "elapsed_seconds": 0.95
+}

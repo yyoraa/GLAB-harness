@@ -1,0 +1,35 @@
+{
+  "diagnosis": [
+    "Brazil retrieval required rework because all three initial queries repeated the narrow term \"lago\" and government-only constraint; the successful revision broadened native waterbody vocabulary to \"lagoa\", \"represa\" and \"reservatório\" and used an allowed news source.",
+    "One planned task was rejected for using a region outside the pilot’s explicit Brazil/United Kingdom scope, indicating a missing pre-dispatch scope check.",
+    "The audit disagreement for W001 lacks specific reviewer findings, so it does not support a targeted extraction or auditing change."
+  ],
+  "changes": [
+    {
+      "role": "main",
+      "instruction_addition": "Before dispatching each bounded retrieval task, verify that its region is in the objective’s explicit region allowlist and that the complete task set does not exceed the stated region and source limits; revise any out-of-scope task locally without spending a retrieval call.",
+      "expected_benefit": "On a replay, zero retrieval tasks should be rejected for regions outside the stated pilot scope, without increasing source, query, or call budgets.",
+      "risk": "A strict allowlist check could suppress a useful cross-border source when the objective intentionally permits regional proxies; such exceptions must remain explicitly authorized by the objective."
+    },
+    {
+      "role": "retrieval",
+      "instruction_addition": "Within the existing query budget, vary the first-pass local-language queries across region-appropriate waterbody synonyms and event terminology instead of repeating one noun; for Brazilian lake searches, include combinations drawn from \"lago\", \"lagoa\", \"represa\" and \"reservatório\". Treat preferred source type as a ranking preference unless the task explicitly makes it mandatory, and record any fallback source type in gaps.",
+      "expected_benefit": "On comparable Brazil tasks, the first retrieval pass should cover multiple locally used waterbody terms and reduce rework caused solely by narrow terminology, while retaining the same query budget and evidence requirements.",
+      "risk": "Broader vocabulary and source-type fallback may lower precision or return retrospective reporting, requiring unchanged checker and human verification of event year, named waterbody, provenance and date roles."
+    }
+  ],
+  "evaluation_plan": [
+    "Replay the same two-region pilot with identical budgets, fixed field definitions, original-evidence requirements and immutable acceptance criteria.",
+    "Confirm that every dispatched task is limited to Brazil or the United Kingdom and that no task receives an out-of-scope rejection.",
+    "Inspect the Brazil query log to verify lexical diversity within three queries, then compare first-pass source yield and rework count with version 0.2.0 without treating self-assessment as measured improvement.",
+    "Require checker and human review to verify the original source text, named waterbody, 2023 occurrence evidence, publication-versus-occurrence date roles and any source-type fallback; retain gaps when these cannot be established."
+  ],
+  "status": "proposed_not_evaluated",
+  "active_version_changed": false,
+  "independent_gold_available": false,
+  "source_run_hash": "8ce6084815be6f6dc044484d6deef51b9b1a5f7dce4ab72af148ae6df36e254a",
+  "time": "2026-12-19T10:21:06.913212+00:00",
+  "model": "gpt-5.6-sol",
+  "reasoning_effort": "medium",
+  "required_next_step": "Evaluate candidate and current version under fixed budgets on independently human-labeled development data; keep final test set isolated."
+}

@@ -1,0 +1,29 @@
+{
+  "version": "0.4.0",
+  "started_at": "2026-12-19T11:48:57.117814+00:00",
+  "mode": "multi_agent",
+  "controller": "llm_main",
+  "execution": "live_model",
+  "model": "gpt-5.6-sol",
+  "role_models": {},
+  "reasoning_effort": "medium",
+  "manifest_hash": "16e23906bba4c5b51261ad0e570e23afda42c64346d389f2e99c46e3ddc3145d",
+  "limits": {
+    "max_steps": 60,
+    "max_calls": 90,
+    "max_tokens": 12000000,
+    "max_sources": 2,
+    "max_seconds": 1200,
+    "max_reworks": 1
+  },
+  "calls": 17,
+  "conservative_reserved_tokens": 227879,
+  "actual_reported_tokens": 243507,
+  "source_count": 1,
+  "candidate_count": 2,
+  "error_count": 0,
+  "unresolved_error_count": 0,
+  "complete": true,
+  "main_steps": 11,
+  "finished_at": "2026-12-19T11:51:41.207473+00:00"
+}

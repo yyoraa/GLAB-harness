@@ -1,0 +1,13 @@
+{
+  "source_id": "previous_M005",
+  "max_bytes": 20000000,
+  "retry_limit": 1,
+  "timeout_seconds": 20,
+  "attempts": [
+    {
+      "attempt": 1,
+      "result": "downloaded",
+      "bytes": 15808425
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+[
+  {
+    "step": 1,
+    "time": "2026-12-19T11:49:02.761852+00:00",
+    "action_id": "adapt_strategy",
+    "reason": "Apply bounded extractor guidance before inspecting the lead to distinguish explicit bloom years from 1984/2014 no-bloom exception years and preserve ambiguous dates as candidates."
+  },
+  {
+    "step": 2,
+    "time": "2026-12-19T11:49:09.047716+00:00",
+    "action_id": "adapt_strategy",
+    "reason": "Retry the previously malformed strategy action with the required schema, targeting the documented extraction error before inspecting the Biwa lead.",
+    "strategy": {
+      "role": "extractor",
+      "guidance": "Treat years stated as no-bloom exceptions as negative evidence, not bloom-event years; preserve exact temporal qualifiers and extract only explicitly reported bloom occurrences.",
+      "evidence": "Earlier extraction confused the Biwa report’s 1984 and 2014 no-bloom exception years with bloom years."
+    }
+  },
+  {
+    "step": 3,
+    "time": "2026-12-19T11:49:11.792718+00:00",
+    "action_id": "inspect_lead:L001",
+    "reason": "Inspect the supplied Lake Biwa government URL as an original source before treating it as event evidence; extraction guidance already addresses the known no-bloom-year error."
+  },
+  {
+    "step": 4,
+    "time": "2026-12-19T11:49:15.066653+00:00",
+    "action_id": "fetch:M001",
+    "reason": "Inspect the admitted Shiga Prefecture original before treating it as event evidence; the extractor safeguard for no-bloom exception years is already in place."
+  },
+  {
+    "step": 5,
+    "time": "2026-12-19T11:49:19.368262+00:00",
+    "action_id": "extract:M001",
+    "reason": "The admitted Shiga Prefecture original is already fetched but has no records; extract it now under the updated safeguard that no-bloom exception years are negative evidence."
+  },
+  {
+    "step": 6,
+    "time": "2026-12-19T11:49:52.068703+00:00",
+    "action_id": "check:M001",
+    "reason": "M001 has been extracted with no validation errors but has not yet undergone Checker review; checking it now is required before linking or origin remediation, and verifies that the no-bloom exception years remain negative evidence."
+  },
+  {
+    "step": 7,
+    "time": "2026-12-19T11:50:02.502558+00:00",
+    "action_id": "find_origin:M001_0",
+    "reason": "The event extraction passed, but Lake Biwa’s natural-lake status remains unknown; locate independent original identity evidence before the required source audit."
+  },
+  {
+    "step": 8,
+    "time": "2026-12-19T11:50:18.625734+00:00",
+    "action_id": "verify_origin:M001_0",
+    "reason": "A relevant Shiga Prefecture origin source has been found; verify it against the event source to resolve Lake Biwa’s natural-lake status before auditing."
+  },
+  {
+    "step": 9,
+    "time": "2026-12-19T11:50:34.705688+00:00",
+    "action_id": "audit:M001",
+    "reason": "M001 has passed extraction and origin checking but still requires its mandatory independent audit; auditing now can detect unsupported event details or temporal misclassification before broader coverage work."
+  },
+  {
+    "step": 10,
+    "time": "2026-12-19T11:51:18.012747+00:00",
+    "action_id": "coverage_audit",
+    "reason": "The admitted event source and natural-origin evidence have passed checks, but no independent coverage search has been completed; audit now for missed Japanese Lake Biwa bloom sources or unresolved gaps without relying on the existing source list."
+  },
+  {
+    "step": 11,
+    "time": "2026-12-19T11:51:41.204154+00:00",
+    "action_id": "finish",
+    "reason": "The admitted event source passed checking and audit, the no-bloom exception years are preserved correctly, and Lake Biwa’s natural origin and identity were independently verified from an original government source. Remaining coverage gaps are explicitly documented, and no further source tasks are permitted."
+  }
+]

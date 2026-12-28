@@ -1,0 +1,121 @@
+{
+  "queries": [
+    "10.1016/j.algal.2026.104558 18661 3845 lake papers dataset",
+    "global freshwater lake algal bloom systematic review bibliography dataset",
+    "global lake algal bloom inventory open dataset freshwater harmful algal blooms",
+    "multi-region lake algal blooms review open data bibliometric corpus"
+  ],
+  "papers": [
+    {
+      "title": "Bibliometric analysis of freshwater algal blooms (1907–2024): Progress in monitoring and management",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2211926426000433",
+      "doi": "10.1016/j.algal.2026.104558",
+      "scope": "Global review and bibliometric analysis of 18,661 inland-water algal-bloom publications from 141 countries, with approximately 300 HydroLAKES-matched lakes in more than 60 countries linked to 3,845 publications.",
+      "reuse": "High-priority lead for its lake-name matching method, geographic research-hotspot map, search methodology and lake-linked bibliography. The article page exposes 185 cited references, which are not the reported 18,661-record bibliometric corpus or the 3,845-record lake-linked subset.",
+      "access_status": "metadata_only",
+      "data_url": null,
+      "limitations": [
+        "Publisher page was paywalled.",
+        "No supplementary file, data repository, data-availability statement or public corpus download was found on the inspected publisher page.",
+        "Public downloadability of both the 18,661-paper corpus and 3,845-paper subset remains unverified; absence of a visible link is not proof that author-held data are unavailable.",
+        "Review covers inland waters, including rivers and reservoirs, rather than lakes alone.",
+        "Bibliometric records and remote-sensing studies are discovery leads, not documentary event labels."
+      ]
+    },
+    {
+      "title": "Harmful algal blooms in inland waters",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11849997/",
+      "doi": "10.1038/s43017-024-00578-2",
+      "scope": "Broad global review of harmful algal blooms across inland waters, covering cyanobacteria and other bloom-forming algae, mechanisms, impacts, monitoring and management.",
+      "reuse": "Reusable review bibliography and conceptual vocabulary for expanding searches beyond cyanobacteria-only terminology and separating bloom occurrence, harmful impacts, toxins and monitoring methods.",
+      "access_status": "full_text",
+      "data_url": null,
+      "limitations": [
+        "Narrative review rather than an event inventory.",
+        "Its cited references are not a claimed complete bibliometric corpus.",
+        "Includes non-lake inland waters.",
+        "Method and review citations require source-level verification before treating them as evidence of dated lake events."
+      ]
+    },
+    {
+      "title": "Global mapping reveals increase in lacustrine algal blooms over the past decade",
+      "url": "https://www.nature.com/articles/s41561-021-00887-x",
+      "doi": "10.1038/s41561-021-00887-x",
+      "scope": "Global Landsat-based mapping for 248,243 freshwater lakes from 1982–2019; reports satellite-detected blooms in 21,878 lakes across six continents.",
+      "reuse": "Large lake candidate inventory for prioritizing documentary searches and linking candidate water bodies to HydroLAKES-style identifiers.",
+      "access_status": "metadata_only",
+      "data_url": null,
+      "limitations": [
+        "Publisher page failed to open during inspection, so data availability was not verified.",
+        "Satellite detections are discovery aids, not independent documentary ground truth or human-verified event labels.",
+        "Optical methods can miss subsurface blooms and do not establish species, toxicity, impacts or contemporary reporting.",
+        "Coverage and detection sensitivity vary with lake size, clouds, image availability and optical conditions."
+      ]
+    },
+    {
+      "title": "Global elevation of algal bloom frequency in large lakes over the past two decades",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12089762/",
+      "doi": "10.1093/nsr/nwaf011",
+      "scope": "Global daily MODIS analysis of 1,956 freshwater lakes larger than 50 km² for 2003–2022, including bloom frequency, onset and persistence; 962 lakes were classed as bloom-affected.",
+      "reuse": "Zenodo-linked lake-level dataset can prioritize lakes and time windows for source-level documentary retrieval; the full-text methods provide explicit inclusion, detection and exclusion rules.",
+      "access_status": "data_link_found",
+      "data_url": "https://zenodo.org/records/14799491",
+      "limitations": [
+        "Zenodo record was not accessible through the web tool, so files, schema, licence and lake identifiers were not checked.",
+        "Remote-sensing observations are not documentary labels and do not establish species composition, toxicity or impacts.",
+        "Restricted to large lakes and excludes some endorheic saline/brackish or optically ambiguous lakes.",
+        "Clouds, surface-only detection and mixed pixels affect coverage."
+      ]
+    },
+    {
+      "title": "A European Multi Lake Survey dataset of environmental variables, phytoplankton pigments and cyanotoxins",
+      "url": "https://www.nature.com/articles/sdata2018226",
+      "doi": "10.1038/sdata.2018.226",
+      "scope": "Multi-country European lake survey combining environmental variables, nutrients, phytoplankton pigments and cyanotoxins in a harmonized table.",
+      "reuse": "Lake list and standardized in-situ biological and chemical measurements can support candidate selection, terminology expansion and validation of lake context independently of satellite products.",
+      "access_status": "data_link_found",
+      "data_url": "http://gleon.grid.unep.ch/",
+      "limitations": [
+        "Nature page failed to open during inspection, and the stated GeoNode endpoint was not independently checked.",
+        "The survey is European rather than global and is a sampling dataset, not a dated documentary-event catalogue.",
+        "Focus on pigments, cyanobacteria and toxins may underrepresent non-cyanobacterial bloom reports.",
+        "Individual measurements should not automatically be converted into bloom events without the study's thresholds and sampling context."
+      ]
+    },
+    {
+      "title": "Bloomin’ Algae data portal",
+      "url": "https://bloominalgae.ceh.ac.uk/",
+      "doi": "",
+      "scope": "Citizen-science reporting portal for freshwater blue-green-algae observations, displaying expert-assigned categories including confirmed bloom, plausible, not a bloom and unable to verify; the FutureLakes catalogue reports records for 2017–2025.",
+      "reuse": "Potentially reusable dated occurrence records, coordinates, photographs and explicit verification categories for source-level checking; negative and indeterminate categories may help audit false positives.",
+      "access_status": "data_link_found",
+      "data_url": "https://bloominalgae.ceh.ac.uk/data/BA_records.csv",
+      "limitations": [
+        "The CSV endpoint was discovered from the portal but failed to open, so fields, licence, geographic coverage and record counts were not checked.",
+        "Despite catalogue wording suggesting global coverage, participation and expert availability are geographically uneven and must be established from the data.",
+        "Restricted to cyanobacteria/blue-green algae and therefore cannot serve as the sole reconstruction source.",
+        "Citizen submissions and portal classifications require preservation of their original labels; no new human-verification labels should be inferred."
+      ]
+    }
+  ],
+  "planning_hints": [
+    "First contact Wang et al. or inspect any author/institutional repository for an export of the 18,661 bibliometric records, the 3,845 lake-linked records, the approximately 300-lake crosswalk and exact database query. Do not substitute the article's 185 cited references for either corpus.",
+    "Use the Wang 2026 approximately 300-lake list, Hou 2022 affected-lake inventory and Wang 2025 1,956-lake table only to rank lake-by-language source tasks; require newspapers, agency notices, monitoring reports or other dated documentary sources for event reconstruction.",
+    "Preserve provenance and evidence type separately: bibliographic lead, satellite candidate, in-situ measurement, citizen report and documentary event should not be merged into one label.",
+    "Expand retrieval vocabulary beyond cyanobacteria to include local-language equivalents of algal bloom, phytoplankton bloom, water bloom, scum, discoloration, eutrophication, fish kill and named non-cyanobacterial freshwater taxa.",
+    "The FutureLakes eLakes metadatabase is a useful secondary inventory of HydroLAKES, national water-quality portals, LIMNADES, Copernicus products and Bloomin’ Algae, but each underlying dataset needs independent access and licensing checks.",
+    "For citizen-science data, retain portal categories exactly and inspect photographs or linked expert decisions where available; do not promote plausible or unable-to-verify records to confirmed events."
+  ],
+  "gaps": [
+    "No public download of Wang et al.'s complete 18,661-paper corpus or 3,845-paper lake-linked subset was located within the four-query budget; the publisher page was paywalled and showed no visible supplementary-data link.",
+    "The exact bibliographic database, full search string, deduplication procedure and lake-name disambiguation rules for Wang et al. could not be inspected from the accessible page.",
+    "Open documentary event inventories remain much scarcer than satellite products, modeled products and biological sampling datasets.",
+    "Likely language and indexing gaps include Chinese beyond English-indexed literature, Russian and other post-Soviet sources, Spanish and Portuguese Latin America, Francophone Africa, Arabic, South Asian languages, Japanese and Korean.",
+    "Africa, Latin America, Central Asia, small island states and smaller lakes are likely underrepresented by large-lake remote sensing and English-language bibliometrics.",
+    "Non-cyanobacterial freshwater blooms, subsurface blooms, winter/cold-water events and reports framed as discoloration, odor, hypoxia or fish mortality remain at risk of omission.",
+    "Dataset access checks failed for the Zenodo record, the European survey's GeoNode endpoint and the Bloomin’ Algae CSV, so their current file availability and licences remain unverified."
+  ],
+  "status": "unverified_planning_leads",
+  "human_verified": false,
+  "time": "2026-12-19T11:20:40.645636+00:00"
+}

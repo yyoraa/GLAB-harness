@@ -1,0 +1,52 @@
+[
+  {
+    "id": "M001-001",
+    "lake": "琵琶湖",
+    "kind": "bloom_event",
+    "dates": [
+      {
+        "value": "2026-07-23",
+        "role": "occurrence",
+        "boundary": "point"
+      },
+      {
+        "value": "2026-07-24",
+        "role": "publication",
+        "boundary": "point"
+      }
+    ],
+    "validation_errors": [],
+    "status": "candidate",
+    "human_verified": false
+  },
+  {
+    "id": "M001-002",
+    "lake": "琵琶湖",
+    "kind": "annual_summary",
+    "dates": [
+      {
+        "value": "1983",
+        "role": "occurrence",
+        "boundary": "point"
+      },
+      {
+        "value": "1984",
+        "role": "unknown",
+        "boundary": "point"
+      },
+      {
+        "value": "2014",
+        "role": "unknown",
+        "boundary": "point"
+      },
+      {
+        "value": "2026-07-24",
+        "role": "publication",
+        "boundary": "point"
+      }
+    ],
+    "validation_errors": [],
+    "status": "candidate",
+    "human_verified": false
+  }
+]

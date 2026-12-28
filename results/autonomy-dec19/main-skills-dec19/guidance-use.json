@@ -1,0 +1,50 @@
+[
+  {
+    "call": "0010-extractor.request",
+    "role": "extractor",
+    "run_guidance": [
+      {
+        "skill": "distinguish-exception-years",
+        "guidance": "Classify each cited year by the source's explicit relation to bloom occurrence. Record a year as an event year only when the original text affirmatively supports occurrence; preserve no-bloom, exception, comparison, and ambiguous years separately.",
+        "status": "candidate_unvalidated",
+        "scope": "advice_subordinate_to_fixed_protocol"
+      }
+    ]
+  },
+  {
+    "call": "0006-extractor.request",
+    "role": "extractor",
+    "run_guidance": [
+      {
+        "skill": "distinguish-exception-years",
+        "guidance": "Classify each cited year by the source's explicit relation to bloom occurrence. Record a year as an event year only when the original text affirmatively supports occurrence; preserve no-bloom, exception, comparison, and ambiguous years separately.",
+        "status": "candidate_unvalidated",
+        "scope": "advice_subordinate_to_fixed_protocol"
+      }
+    ]
+  },
+  {
+    "call": "0012-checker.request",
+    "role": "checker",
+    "run_guidance": [
+      {
+        "skill": "distinguish-exception-years",
+        "guidance": "Compare every extracted event year with its surrounding original-language sentence and reject years supported only as no-bloom exceptions, historical comparisons, or ambiguous chronology.",
+        "status": "candidate_unvalidated",
+        "scope": "advice_subordinate_to_fixed_protocol"
+      }
+    ]
+  },
+  {
+    "call": "0008-checker.request",
+    "role": "checker",
+    "run_guidance": [
+      {
+        "skill": "distinguish-exception-years",
+        "guidance": "Compare every extracted event year with its surrounding original-language sentence and reject years supported only as no-bloom exceptions, historical comparisons, or ambiguous chronology.",
+        "status": "candidate_unvalidated",
+        "scope": "advice_subordinate_to_fixed_protocol"
+      }
+    ]
+  }
+]

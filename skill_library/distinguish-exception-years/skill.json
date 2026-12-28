@@ -1,0 +1,20 @@
+{
+  "definition": {
+    "name": "distinguish-exception-years",
+    "purpose": "Prevent historical exception, comparison, and no-bloom years from being recorded as bloom-event years.",
+    "trigger": "A source discusses bloom history, first/last occurrence, recurrence, or years when blooms did not occur.",
+    "steps": [
+      "extract",
+      "check"
+    ],
+    "guidance": {
+      "extractor": "Classify each cited year by the source's explicit relation to bloom occurrence. Record a year as an event year only when the original text affirmatively supports occurrence; preserve no-bloom, exception, comparison, and ambiguous years separately.",
+      "checker": "Compare every extracted event year with its surrounding original-language sentence and reject years supported only as no-bloom exceptions, historical comparisons, or ambiguous chronology."
+    },
+    "evidence": "Prior Biwa extraction confused the report's 1984 and 2014 no-bloom exception years with bloom years."
+  },
+  "origin": "main_created",
+  "status": "candidate_unvalidated",
+  "definition_hash": "a85b2be45f548de18ef1bbdfeff519533f10a24c0ae1e021b886c72481cb0a33",
+  "created_at": "2026-12-19T11:51:14.790320+00:00"
+}

@@ -1,0 +1,50 @@
+{
+  "objective": "Process only the six supplied original-source snapshots for algal-bloom records. Complete extraction, checks and required independent audits. Resolve disagreements with at most one rework or escalate. Do not search new sources, investigate lake origins or add skills in this bounded source-processing benchmark. Use complete source workflows when available. Preserve annual summaries and uncertain natural origin separately; no human verification. Prefer one normal processing batch for all six sources when the configured concurrency permits. All source evidence must remain separately checked. This is a six-source concurrency stability run.",
+  "regions": [],
+  "sources": [
+    {
+      "id": "M001",
+      "url": "https://www.kkr.mlit.go.jp/biwako/aquabiwa/aqua/env-plankton.html",
+      "title": "MLIT Lake Biwa plankton history",
+      "snapshot_sha256": "faff3123a7517ed982acd8d63632285506e1b31b3200862e0856c455f74d8e2a",
+      "snapshot_bytes": 2656
+    },
+    {
+      "id": "M003",
+      "url": "https://www.argentina.gob.ar/noticias/crecimiento-masivo-de-algas-microscopicas-en-el-parque-nacional-laguna-blanca",
+      "title": "Crecimiento masivo de algas microscópicas en el Parque Nacional Laguna Blanca",
+      "snapshot_sha256": "f15c8247a5705e3be49178b589739c28e4a57feedc683a377e92249adaf45da6",
+      "snapshot_bytes": 3489
+    },
+    {
+      "id": "W004",
+      "url": "https://www.hbrc.govt.nz/our-council/news/archive/article/10/potentially-toxic-algal-bloom-in-lake-tutira",
+      "title": "Potentially Toxic Algal Bloom in Lake Tutira",
+      "snapshot_sha256": "60023d42f9047676e70db086ec914c85f224b5b457f333f2064e46f7ef09262a",
+      "snapshot_bytes": 16658
+    },
+    {
+      "id": "M006",
+      "url": "https://www.gov.pl/web/wios-gdansk/zakwit-sinic-na-jeziorze-studzieniczno-w-gminie-miastko",
+      "title": "Zakwit sinic na jeziorze Studzieniczno w gminie Miastko",
+      "snapshot_sha256": "bc29aafe8a838c389a71daf6adcfed1fb45aaef5f3f209dcc41c387f41680004",
+      "snapshot_bytes": 4081
+    },
+    {
+      "id": "M008",
+      "url": "https://www.nbc26.com/news/local-news/blue-green-algae-confirmed-in-green-lake",
+      "title": "Blue-green algae confirmed in Green Lake",
+      "snapshot_sha256": "ce5486c8a28d4ffae1321fd2ccba6c4a7ab9112af36c99e9b28ce34e2c5b5708",
+      "snapshot_bytes": 4134
+    },
+    {
+      "id": "S05",
+      "url": "https://science.nasa.gov/earth/earth-observatory/harmful-bloom-in-lake-atitlan-guatemala-41385/",
+      "title": "NASA Atitlan",
+      "original_access_date": "2026-12-08",
+      "source_type": "government_satellite",
+      "snapshot_sha256": "33fc3f2d563d44f2f709e2c498b02311db2007a047e4dfc09d30546290068170",
+      "snapshot_bytes": 12227
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "error_id": "E001",
+  "run_id": "run-to-be-reviewed",
+  "role": "extractor",
+  "error_type": "negation_misread",
+  "bad_output": "A no-bloom year was output as a bloom event",
+  "gold_correction": "UNVERIFIED: human correction required",
+  "source_evidence": "UNVERIFIED: original URL and paragraph required",
+  "status": "candidate",
+  "candidate_fix": "Check the original language negation and year role",
+  "evaluation": null,
+  "promoted_version": null,
+  "scope": {
+    "regions": [
+      "Japan"
+    ],
+    "lakes": [
+      "Lake Biwa"
+    ],
+    "source_types": [
+      "government"
+    ],
+    "terms": [
+      "no-bloom"
+    ]
+  }
+}

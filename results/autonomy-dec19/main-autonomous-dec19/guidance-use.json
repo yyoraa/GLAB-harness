@@ -1,0 +1,27 @@
+[
+  {
+    "call": "0006-extractor.request",
+    "role": "extractor",
+    "run_guidance": [
+      {
+        "role": "extractor",
+        "guidance": "Treat years stated as no-bloom exceptions as negative evidence, not bloom-event years; preserve exact temporal qualifiers and extract only explicitly reported bloom occurrences.",
+        "evidence": "Earlier extraction confused the Biwa report’s 1984 and 2014 no-bloom exception years with bloom years.",
+        "version": 1,
+        "time": "2026-12-19T11:49:09.047797+00:00",
+        "scope": "run_only_advice",
+        "performance_improvement": "not_evaluated",
+        "baseline": {
+          "calls": 2,
+          "errors": 0,
+          "candidates": 0
+        }
+      }
+    ]
+  },
+  {
+    "call": "0008-checker.request",
+    "role": "checker",
+    "run_guidance": []
+  }
+]

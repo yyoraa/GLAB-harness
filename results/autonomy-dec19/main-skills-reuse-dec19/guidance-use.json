@@ -1,0 +1,19 @@
+[
+  {
+    "call": "0005-extractor.request",
+    "role": "extractor",
+    "run_guidance": []
+  },
+  {
+    "call": "0007-checker.request",
+    "role": "checker",
+    "run_guidance": [
+      {
+        "skill": "recover-source-leads",
+        "guidance": "For retrieval, partial geographic coverage is a gap, not grounds to reject every useful URL. At extraction, require original evidence for all event fields.",
+        "status": "procedure_not_effectiveness_claim",
+        "scope": "advice_subordinate_to_fixed_protocol"
+      }
+    ]
+  }
+]

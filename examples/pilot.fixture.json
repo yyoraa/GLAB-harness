@@ -1,0 +1,91 @@
+{
+  "_notice": "Hand-authored fixture responses solely for deterministic integration testing, NOT live model output or human gold.",
+  "extractor:S04": {
+    "records": []
+  },
+  "checker:S04:0": {
+    "verdict": "human",
+    "issues": [
+      "Report concerns Toledo water impacts; lake identity not explicitly grounded in this source."
+    ]
+  },
+  "auditor:S04": {
+    "records": []
+  },
+  "extractor:S05": {
+    "records": [
+      {
+        "lake": "Lake Atitlán",
+        "country": "Guatemala",
+        "waterbody_type": "lake",
+        "kind": "bloom_event",
+        "description": "Cyanobacterial bloom visible in the November 22, 2009 image.",
+        "dates": [
+          {
+            "value": "2009-11-22",
+            "role": "occurrence",
+            "boundary": "point",
+            "quote": "A large bloom of cyanobacteria, more commonly known as blue-green algae, spread across Guatemala’s Lake Atitlán in green filaments and strands that are clearly visible in this simulated-natural-color image from November 22, 2009."
+          },
+          {
+            "value": "2009-11-28",
+            "role": "publication",
+            "boundary": "point",
+            "quote": "Image of the Day for November 28, 2009"
+          }
+        ],
+        "evidence": {
+          "lake": "Lake Atitlán",
+          "country": "Guatemala",
+          "waterbody_type": "Lake Atitlán",
+          "kind": "A large bloom of cyanobacteria, more commonly known as blue-green algae, spread across Guatemala’s Lake Atitlán in green filaments and strands that are clearly visible in this simulated-natural-color image from November 22, 2009.",
+          "description": "A large bloom of cyanobacteria, more commonly known as blue-green algae, spread across Guatemala’s Lake Atitlán in green filaments and strands that are clearly visible in this simulated-natural-color image from November 22, 2009."
+        },
+        "uncertainties": [
+          "Remote-sensing-derived evidence; requires independent ground evidence before use as validation truth.",
+          "Full bloom start and end unknown."
+        ]
+      }
+    ]
+  },
+  "checker:S05:0": {
+    "verdict": "pass",
+    "issues": []
+  },
+  "auditor:S05": {
+    "records": [
+      {
+        "lake": "Lake Atitlán",
+        "country": "Guatemala",
+        "waterbody_type": "lake",
+        "kind": "bloom_event",
+        "description": "Cyanobacterial bloom visible in the November 22, 2009 image.",
+        "dates": [
+          {
+            "value": "2009-11-22",
+            "role": "occurrence",
+            "boundary": "point",
+            "quote": "A large bloom of cyanobacteria, more commonly known as blue-green algae, spread across Guatemala’s Lake Atitlán in green filaments and strands that are clearly visible in this simulated-natural-color image from November 22, 2009."
+          },
+          {
+            "value": "2009-11-28",
+            "role": "publication",
+            "boundary": "point",
+            "quote": "Image of the Day for November 28, 2009"
+          }
+        ],
+        "evidence": {
+          "lake": "Lake Atitlán",
+          "country": "Guatemala",
+          "waterbody_type": "Lake Atitlán",
+          "kind": "A large bloom of cyanobacteria, more commonly known as blue-green algae, spread across Guatemala’s Lake Atitlán in green filaments and strands that are clearly visible in this simulated-natural-color image from November 22, 2009.",
+          "description": "A large bloom of cyanobacteria, more commonly known as blue-green algae, spread across Guatemala’s Lake Atitlán in green filaments and strands that are clearly visible in this simulated-natural-color image from November 22, 2009."
+        },
+        "uncertainties": [
+          "Remote-sensing-derived evidence; requires independent ground evidence before use as validation truth.",
+          "Full bloom start and end unknown."
+        ]
+      }
+    ]
+  }
+}

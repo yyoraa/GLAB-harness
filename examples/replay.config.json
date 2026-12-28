@@ -1,0 +1,12 @@
+{
+  "provider": "replay",
+  "fixture": "pilot.fixture.json",
+  "max_calls": 20,
+  "max_tokens": 300000,
+  "max_sources": 10,
+  "max_source_chars": 40000,
+  "max_seconds": 600,
+  "max_reworks": 1,
+  "audit_fraction": 1,
+  "seed": 42
+}

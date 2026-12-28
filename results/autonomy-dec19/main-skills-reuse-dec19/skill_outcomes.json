@@ -1,0 +1,28 @@
+[
+  {
+    "event": "activated",
+    "name": "recover-source-leads",
+    "time": "2026-12-19T11:54:26.313904+00:00",
+    "reason": "Activate the existing lead-recovery workflow before inspecting the pending Lake Biwa source, as required, without duplicating the skill.",
+    "calls_before": 1,
+    "errors_before": 0,
+    "candidates_before": 0,
+    "current_calls": 18,
+    "current_errors": 0,
+    "current_candidates": 2,
+    "comparison": "descriptive_only_not_causal_evaluation"
+  },
+  {
+    "event": "activated",
+    "name": "verify-natural-lake",
+    "time": "2026-12-19T11:55:30.409773+00:00",
+    "reason": "The checked Lake Biwa records still have unknown natural origin; activate the existing verification workflow before initiating independent origin research.",
+    "calls_before": 8,
+    "errors_before": 0,
+    "candidates_before": 2,
+    "current_calls": 18,
+    "current_errors": 0,
+    "current_candidates": 2,
+    "comparison": "descriptive_only_not_causal_evaluation"
+  }
+]

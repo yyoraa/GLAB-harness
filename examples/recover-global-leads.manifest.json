@@ -1,0 +1,117 @@
+{
+  "objective": "Recover and inspect every supplied original source lead under saved Overleaf protocol. Some were rejected because a broad retrieval task was only partly fulfilled or natural origin was not established. Fetch the original first; no snippet-derived events. Only natural lakes enter the final event table; unknown natural origin remains a lead. Exclude reservoirs, rivers, artificial and marine waters. Distinguish actual bloom occurrences, annual summaries, methods/risk-only pages, sampling and non-bloom observations. Extract all supported events with exact date roles and units. Do not presume that supplied sources are relevant; empty records is valid. Use checking, rework and independent source audit; never assign human_verified. PDF reading is available but excessive length or access failure must be recorded.",
+  "sources": [
+    {
+      "id": "R001",
+      "url": "https://www.firi.go.ug/Microalgae/project.html",
+      "title": "Project | MicroAlgea",
+      "source_type": "government",
+      "recovery_note": "Unverified retrieval lead; inspect original independently. Prior rejection or search summary is not event truth."
+    },
+    {
+      "id": "R002",
+      "url": "https://www.maji.go.tz/uploads/publications/sw1774606725-27032026WSSR%202025%20Final.pdf",
+      "title": "Water Sector Status Report 2025",
+      "source_type": "government",
+      "recovery_note": "Unverified retrieval lead; inspect original independently. Prior rejection or search summary is not event truth."
+    },
+    {
+      "id": "R003",
+      "url": "https://www.hlj.gov.cn/hljapp/c116062/202608/c00_31964679.shtml",
+      "title": "我省一项污染水体净化处理技术获国家发明专利授权",
+      "source_type": "government",
+      "recovery_note": "Unverified retrieval lead; inspect original independently. Prior rejection or search summary is not event truth."
+    },
+    {
+      "id": "R004",
+      "url": "https://www.gonghe.gov.cn/lnb/zjgh1/stgh1__zjgh/stgh/content_1013646847",
+      "title": "青海湖流域全面推进山水林田湖草沙一体化保护和修复工程",
+      "source_type": "government",
+      "recovery_note": "Unverified retrieval lead; inspect original independently. Prior rejection or search summary is not event truth."
+    },
+    {
+      "id": "R005",
+      "url": "https://portal.sma.gob.cl/index.php/reforzamiento-de-la-fiscalizacion-sma-establece-plan-preventivo-ante-posibles-contingencias-por-bloom-algal-en-el-lago-villarrica/",
+      "title": "Reforzamiento de la fiscalización: SMA establece plan preventivo ante posibles contingencias por bloom algal en el Lago Villarrica",
+      "source_type": "government",
+      "recovery_note": "Unverified retrieval lead; inspect original independently. Prior rejection or search summary is not event truth."
+    },
+    {
+      "id": "R006",
+      "url": "https://seremi9.redsalud.gob.cl/seremi-de-salud-y-medio-ambiente-descartan-presencia-toxinas-de-riesgo-para-la-salud-en-playa-grande/",
+      "title": "SEREMI de Salud y Medio Ambiente descartan presencia toxinas de riesgo para la salud en Playa Grande de Pucón y Pucará de Villarrica",
+      "source_type": "government",
+      "recovery_note": "Unverified retrieval lead; inspect original independently. Prior rejection or search summary is not event truth."
+    },
+    {
+      "id": "R007",
+      "url": "https://www.waikatoregion.govt.nz/assets/Uploads/FAQ-algal-bloom-Lake-Taupo-Dec-2017.pdf",
+      "title": "Lake Taupō Algae Blooms: Frequently Asked Questions — Current at 7am, 15 December 2017",
+      "source_type": "government",
+      "recovery_note": "Unverified retrieval lead; inspect original independently. Prior rejection or search summary is not event truth."
+    },
+    {
+      "id": "R008",
+      "url": "https://www.waikatoregion.govt.nz/assets/WRC/TR202204.pdf",
+      "title": "Water quality of Lake Taupō and its catchment to 2020",
+      "source_type": "government",
+      "recovery_note": "Unverified retrieval lead; inspect original independently. Prior rejection or search summary is not event truth."
+    },
+    {
+      "id": "R009",
+      "url": "https://data.environment.sa.gov.au/Content/Publications/CLLMM_231_Nutrient%20Cycling%20and%20Phytoplankton%20Communities_2010.pdf",
+      "title": "Nutrient Cycling and Phytoplankton Communities in Lakes Alexandrina and Albert",
+      "source_type": "government",
+      "recovery_note": "Unverified retrieval lead; inspect original independently. Prior rejection or search summary is not event truth."
+    },
+    {
+      "id": "R010",
+      "url": "https://www.doc.govt.nz/contentassets/f3de48d185484b7d9399443d69c2ea04/management-plan-for-the-taupo-waters.pdf",
+      "title": "Management Plan for Taupō Waters",
+      "source_type": "government",
+      "recovery_note": "Unverified retrieval lead; inspect original independently. Prior rejection or search summary is not event truth."
+    },
+    {
+      "id": "R011",
+      "url": "https://www.zh.ch/de/gesundheit/lebensmittel-gebrauchsgegenstaende/gebrauchsgegenstaende/bade-duschwasser/blaualgen.html",
+      "title": "Blaualgen | Kanton Zürich",
+      "source_type": "government",
+      "recovery_note": "Unverified retrieval lead; inspect original independently. Prior rejection or search summary is not event truth."
+    },
+    {
+      "id": "R012",
+      "url": "https://www.lfu.bayern.de/wasser/gewaesserkundlicher_jahresbericht_2024/seen/gewaesserqualitaet/index.htm",
+      "title": "Gewässerqualität der Seen – Gewässerkundlicher Jahresbericht 2024",
+      "source_type": "government",
+      "recovery_note": "Unverified retrieval lead; inspect original independently. Prior rejection or search summary is not event truth."
+    },
+    {
+      "id": "R013",
+      "url": "https://www.usgs.gov/programs/environmental-health-program/science/cyanobacteria-2016-lake-okeechobee-harmful-algal",
+      "title": "Cyanobacteria from 2016 Lake Okeechobee Harmful Algal Bloom Photo-Documented",
+      "source_type": "government",
+      "recovery_note": "Unverified retrieval lead; inspect original independently. Prior rejection or search summary is not event truth."
+    },
+    {
+      "id": "R014",
+      "url": "https://www.csa-asc.gc.ca/eng/satellites/earth-observation/satelliteart/beautifully-unfortunate-lake-winnipeg-manitoba.asp",
+      "title": "Beautifully Unfortunate",
+      "source_type": "government",
+      "recovery_note": "Unverified retrieval lead; inspect original independently. Prior rejection or search summary is not event truth."
+    },
+    {
+      "id": "R015",
+      "url": "https://eventoscientificos.ifsc.edu.br/index.php/sepei/sepei2014/paper/download/689/637#page=1",
+      "title": "Floração de cianobactérias e o efeito sobre a biota aquática na Lagoa do Peri, SC, Brasil",
+      "source_type": "paper",
+      "recovery_note": "Unverified retrieval lead; inspect original independently. Prior rejection or search summary is not event truth."
+    },
+    {
+      "id": "R016",
+      "url": "https://www.nies.go.jp/kanko/gyomu/pdf/f072-1995.pdf#page=61",
+      "title": "北海道における水の華の発生状況",
+      "source_type": "paper",
+      "recovery_note": "Unverified retrieval lead; inspect original independently. Prior rejection or search summary is not event truth."
+    }
+  ]
+}

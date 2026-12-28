@@ -1,0 +1,21 @@
+{
+  "note": "Existing source snapshots; no new collection and no human verification.",
+  "sources": [
+    {
+      "id": "S04",
+      "path": "sources/S04.txt",
+      "url": "https://www.cdc.gov/mmwr/volumes/65/wr/mm6535a1.htm",
+      "title": "CDC Toledo 2014",
+      "original_access_date": "2026-12-08",
+      "source_type": "government"
+    },
+    {
+      "id": "S05",
+      "path": "sources/S05.txt",
+      "url": "https://science.nasa.gov/earth/earth-observatory/harmful-bloom-in-lake-atitlan-guatemala-41385/",
+      "title": "NASA Atitlan",
+      "original_access_date": "2026-12-08",
+      "source_type": "government_satellite"
+    }
+  ]
+}

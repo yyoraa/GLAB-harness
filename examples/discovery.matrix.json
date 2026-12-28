@@ -1,0 +1,5 @@
+{"tasks":[
+  {"region":"North America","country":"US","language":"en","source_type":"government","query":"Lake Erie algal bloom 2014 site:cdc.gov"},
+  {"region":"South America","country":"BR","language":"pt-br","source_type":"paper","query":"lago Tefé floração Euglena 2023"},
+  {"region":"Europe","country":"GB","language":"en","source_type":"government","query":"Lough Neagh algal bloom 2023 site:daera-ni.gov.uk"}
+]}

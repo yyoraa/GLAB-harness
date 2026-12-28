@@ -1,0 +1,13 @@
+{
+  "objective": "Pilot autonomous remediation for Japanese natural-lake algal bloom collection. Main must own this loop: assess prior failures, decide whether and how to adapt strategy, inspect a previously rejected lead, independently audit gaps, and resolve unknown lake origin from originals. Prior observed failures in earlier runs: retrieval Checker rejected useful partial-coverage URLs; extractor confused 1984/2014 no-bloom exception years with bloom years in a Biwa report; Lake-name/freshwater wording was mistaken for natural-origin proof. Preserve all these safeguards. Use at most two event sources; do not claim global completeness. Additional audit leads beyond this source budget may be deferred with reasons. The supplied lead is not verified event truth. Do not wait for an external assistant to perform remediation. User now asks Main to maintain its own skills. Builtin skills cover recovery/origin/search, but do not cover the observed historical no-bloom exception-year extraction error. Assess that gap, add a reusable skill if warranted, activate it, and apply it to actual extraction/checking in this run. Persist candidates to the configured skill library. Prefer skills over duplicating the same advice in adapt_strategy.",
+  "regions": [],
+  "sources": [],
+  "leads": [
+    {
+      "url": "https://www.pref.shiga.lg.jp/dk00/press-release/30184.html",
+      "title": "Shiga Prefecture Lake Biwa bloom report",
+      "relevance": "Earlier useful source withheld from search admission; requires original inspection and natural-origin proof."
+    }
+  ],
+  "collection_scope": "Independently search original evidence of algal blooms in natural lakes in Japan, all taxa and historical years. No HAEDAT, artificial lakes, reservoirs, rivers or marine waters."
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "M001-001",
+    "lake": "Lake Biwa",
+    "kind": "bloom_event",
+    "status": "needs_review",
+    "checker": "pass",
+    "human_verified": false
+  },
+  {
+    "id": "M001-002",
+    "lake": "Lake Biwa",
+    "kind": "annual_summary",
+    "status": "needs_review",
+    "checker": "pass",
+    "human_verified": false
+  },
+  {
+    "id": "M003-001",
+    "lake": "Laguna Blanca",
+    "kind": "bloom_event",
+    "status": "candidate",
+    "checker": "pass",
+    "human_verified": false
+  },
+  {
+    "id": "M003-002",
+    "lake": "Laguna Blanca",
+    "kind": "bloom_event",
+    "status": "candidate",
+    "checker": "pass",
+    "human_verified": false
+  },
+  {
+    "id": "W004-001",
+    "lake": "Lake Tutira",
+    "kind": "bloom_event",
+    "status": "needs_review",
+    "checker": "human",
+    "human_verified": false
+  },
+  {
+    "id": "W004-002",
+    "lake": "Lake Tutira",
+    "kind": "bloom_event",
+    "status": "needs_review",
+    "checker": "human",
+    "human_verified": false
+  },
+  {
+    "id": "M006-001",
+    "lake": "Studzieniczno",
+    "kind": "bloom_event",
+    "status": "candidate",
+    "checker": "pass",
+    "human_verified": false
+  },
+  {
+    "id": "M008-001",
+    "lake": "Green Lake",
+    "kind": "bloom_event",
+    "status": "needs_review",
+    "checker": "human",
+    "human_verified": false
+  }
+]

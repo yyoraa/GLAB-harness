@@ -1,0 +1,590 @@
+[
+  {
+    "step": 1,
+    "time": "2026-12-19T12:04:47.274855+00:00",
+    "active_skill": null,
+    "strategy_version": 0,
+    "action_id": "use_skill:recover-source-leads",
+    "reason": "A pending original government lead for Lake Biwa is already available; activate the lead-recovery workflow before inspecting and validating it."
+  },
+  {
+    "step": 2,
+    "time": "2026-12-19T12:04:50.658859+00:00",
+    "active_skill": "recover-source-leads",
+    "strategy_version": 0,
+    "action_id": "inspect_lead:L001",
+    "reason": "The active lead-recovery workflow has a pending original government source for Lake Biwa; inspect it now so it can enter fetch, extraction, and checking without being treated as event truth prematurely."
+  },
+  {
+    "step": 3,
+    "time": "2026-12-19T12:04:53.399856+00:00",
+    "active_skill": "recover-source-leads",
+    "strategy_version": 0,
+    "action_id": "fetch:M001",
+    "reason": "Fetch the admitted original MLIT Lake Biwa lead so its event chronology can be extracted and checked, with special care to distinguish bloom years from no-bloom exceptions."
+  },
+  {
+    "step": 4,
+    "time": "2026-12-19T12:04:57.738542+00:00",
+    "active_skill": "recover-source-leads",
+    "strategy_version": 0,
+    "action_id": "use_skill:distinguish-exception-years",
+    "reason": "The fetched Lake Biwa history source discusses bloom chronology, and prior Biwa work specifically confused no-bloom exception years with event years; activate the targeted extraction/checking workflow before extraction."
+  },
+  {
+    "step": 5,
+    "time": "2026-12-19T12:05:01.033394+00:00",
+    "active_skill": "distinguish-exception-years",
+    "strategy_version": 0,
+    "action_id": "extract:M001",
+    "reason": "The original Lake Biwa government source is fetched and the exception-year skill is active; extract its event claims now, preserving no-bloom and ambiguous years separately for checking."
+  },
+  {
+    "step": 6,
+    "time": "2026-12-19T12:05:43.789744+00:00",
+    "active_skill": "distinguish-exception-years",
+    "strategy_version": 0,
+    "action_id": "check:M001",
+    "reason": "Check the extracted Lake Biwa records now, focusing on corrupted verbatim evidence, the unsupported waterbody-type field, exception-year handling, and unresolved natural-lake status before any audit or linking."
+  },
+  {
+    "step": 7,
+    "time": "2026-12-19T12:05:53.928738+00:00",
+    "active_skill": "distinguish-exception-years",
+    "strategy_version": 0,
+    "action_id": "rework:M001",
+    "reason": "Repair the two validation failures by supplying verbatim waterbody-type evidence while preserving the encoding and natural-origin uncertainties."
+  },
+  {
+    "step": 8,
+    "time": "2026-12-19T12:06:16.810971+00:00",
+    "active_skill": "distinguish-exception-years",
+    "strategy_version": 0,
+    "action_id": "check:M001",
+    "reason": "M001 has been re-extracted under the exception-year skill and has no validation errors, but its encoding-damaged event claims still require Checker review before origin verification, linking, or audit."
+  },
+  {
+    "step": 9,
+    "time": "2026-12-19T12:06:30.244448+00:00",
+    "active_skill": "distinguish-exception-years",
+    "strategy_version": 0,
+    "action_id": "use_skill:verify-natural-lake",
+    "reason": "Lake Biwa’s event evidence passed checking, but its natural-lake status remains unknown; activate the origin-verification workflow before auditing or linking the source."
+  },
+  {
+    "step": 10,
+    "time": "2026-12-19T12:06:33.404235+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "find_origin:M001_0",
+    "reason": "The checked Lake Biwa records still lack independent evidence that the waterbody is a natural lake; resolve that required identity/origin gap before auditing."
+  },
+  {
+    "step": 11,
+    "time": "2026-12-19T12:06:51.545112+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "verify_origin:M001_0",
+    "reason": "The origin search found a government source describing Lake Biwa as a tectonic lake; verify it against the event source to resolve the required natural-lake identity check before auditing."
+  },
+  {
+    "step": 12,
+    "time": "2026-12-19T12:07:07.244706+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "audit:M001",
+    "reason": "M001 passed source checking and its independent origin evidence supports Lake Biwa’s natural status, but the encoding-corrupted event identity remains ambiguous; perform the required audit before linking or further remediation."
+  },
+  {
+    "step": 13,
+    "time": "2026-12-19T12:07:45.866654+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "escalate:M001",
+    "reason": "The natural-origin source is adequate, but severe encoding corruption leaves the event source’s Lake Biwa identity ambiguous, and the independent audit disagrees with the extracted records; this requires human review rather than further origin revision."
+  },
+  {
+    "step": 14,
+    "time": "2026-12-19T12:07:53.829821+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "create_task",
+    "reason": "Only one Asian source has been processed and its identity remains human-escalated; expand the bounded batch with a nonredundant African government-source search.",
+    "task": {
+      "region": "Africa",
+      "language": "fr",
+      "source_type": "government",
+      "objective": "Find an accessible original government record documenting a bloom occurrence in a named natural African lake between 1950 and 2026, with an explicit occurrence date or year and bloom terminology.",
+      "query_budget": 2
+    }
+  },
+  {
+    "step": 15,
+    "time": "2026-12-19T12:07:59.450786+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "retrieve:Q001",
+    "reason": "Execute the pending bounded Africa government-source search; Lake Biwa’s remaining identity ambiguity is already escalated for human review and is unlikely to be repaired by another origin-only lookup."
+  },
+  {
+    "step": 16,
+    "time": "2026-12-19T12:08:15.401774+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "check_retrieval:Q001",
+    "reason": "The Africa government search returned no sources and must be checked before revising its source type or query strategy."
+  },
+  {
+    "step": 17,
+    "time": "2026-12-19T12:08:26.209072+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "revise_task:Q001",
+    "reason": "The Africa government search returned no usable URLs and Checker recommends a focused revision; switch to accessible primary papers rather than repeat generic government-domain queries.",
+    "task": {
+      "region": "Africa",
+      "language": "en",
+      "source_type": "paper",
+      "objective": "Find an accessible original primary paper documenting an algal or cyanobacterial bloom occurrence in a named natural African lake between 1950 and 2026, with an explicit occurrence date or year and affirmative bloom terminology.",
+      "query_budget": 2
+    }
+  },
+  {
+    "step": 18,
+    "time": "2026-12-19T12:08:30.325049+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "retrieve:Q001",
+    "reason": "Run the pending revised Africa search using an accessible primary paper, since the prior government-only retrieval returned no usable source and the focused source-type revision is ready."
+  },
+  {
+    "step": 19,
+    "time": "2026-12-19T12:08:45.723808+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "inspect_lead:L002",
+    "reason": "Inspect the accessible primary African paper to verify its Lake Victoria bloom evidence and natural-lake identity before extraction and checking."
+  },
+  {
+    "step": 20,
+    "time": "2026-12-19T12:08:49.244680+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "fetch:M002",
+    "reason": "Fetch the admitted accessible primary paper so its Lake Victoria 2022 bloom evidence can be extracted and checked; the unresolved Biwa identity issue is already escalated to a human."
+  },
+  {
+    "step": 21,
+    "time": "2026-12-19T12:08:53.746536+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "check_retrieval:Q001",
+    "reason": "The revised Africa paper search found an accessible primary Lake Victoria bloom source, but its current retrieval check still reflects the failed earlier government search; recheck the updated report before further source processing."
+  },
+  {
+    "step": 22,
+    "time": "2026-12-19T12:09:06.446430+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "revise_origin:M001_0",
+    "reason": "Lake Biwa’s natural origin is supported, but the mojibake-corrupted event source leaves lake identity ambiguous; retry with a different original source before linking."
+  },
+  {
+    "step": 23,
+    "time": "2026-12-19T12:09:21.679548+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "verify_origin:M001_0",
+    "reason": "The revised official Shiga Prefecture origin source is ready for checking; verify whether it establishes Lake Biwa’s natural tectonic origin while preserving the unresolved event-identity ambiguity caused by corrupted text."
+  },
+  {
+    "step": 24,
+    "time": "2026-12-19T12:09:44.473809+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "coverage_audit",
+    "reason": "Run an independent search now because only Asia and Africa have leads, the African source failed oversized-document fetching, and Europe, the Americas, and Oceania remain uncovered."
+  },
+  {
+    "step": 25,
+    "time": "2026-12-19T12:10:12.080885+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "inspect_lead:L006",
+    "reason": "Inspect the accessible Argentine government event notice next; it offers explicit bloom chronology and taxon evidence for natural Laguna Blanca, broadening South American coverage without repeating the unresolved Lake Biwa work or risking another oversized PDF."
+  },
+  {
+    "step": 26,
+    "time": "2026-12-19T12:10:15.798907+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "fetch:M003",
+    "reason": "Fetch the admitted Argentine government notice next; it is an accessible, unprocessed South American event lead with explicit bloom terminology and occurrence timing, ready for source-level extraction and checking."
+  },
+  {
+    "step": 27,
+    "time": "2026-12-19T12:10:19.050184+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "extract:M003",
+    "reason": "M003 is already fetched and is an original Argentine government bloom notice; extract its dated Laguna Blanca event evidence before opening additional leads."
+  },
+  {
+    "step": 28,
+    "time": "2026-12-19T12:10:47.863658+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "check:M003",
+    "reason": "M003 has two extracted Laguna Blanca bloom records but no Checker verdict; validate event dates, taxa, and the unresolved natural-lake status before origin verification or linking."
+  },
+  {
+    "step": 29,
+    "time": "2026-12-19T12:10:58.518884+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "find_origin:M003_0",
+    "reason": "The 2024 Laguna Blanca bloom record passed checking but still lacks independent evidence that the lake is naturally formed; resolve that eligibility gap before auditing or linking it."
+  },
+  {
+    "step": 30,
+    "time": "2026-12-19T12:11:17.583417+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "verify_origin:M003_0",
+    "reason": "The Laguna Blanca bloom records passed checking, and an independent geological source is ready to test the still-unknown natural-lake status before auditing or linking."
+  },
+  {
+    "step": 31,
+    "time": "2026-12-19T12:11:29.026462+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "revise_origin:M003_0",
+    "reason": "Laguna Blanca’s bloom records passed checking, but natural-lake status remains unresolved because the first origin source returned an anti-bot page; retry with a different accessible original source before auditing."
+  },
+  {
+    "step": 32,
+    "time": "2026-12-19T12:11:51.068653+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "verify_origin:M003_0",
+    "reason": "Check the APN management plan against the Laguna Blanca event record; it may resolve natural-lake identity and origin, while its qualified formation language requires independent Checker review."
+  },
+  {
+    "step": 33,
+    "time": "2026-12-19T12:11:57.884548+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "audit:M003",
+    "reason": "M003 passed checking and requires an independent audit; auditing now can test the two event records before further origin resolution or linking."
+  },
+  {
+    "step": 34,
+    "time": "2026-12-19T12:12:35.339467+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "create_task",
+    "reason": "Oceania remains entirely uncovered, while current leads already cover Asia, Europe, and South America; launch a bounded local-government search for an original dated natural-lake bloom record.",
+    "task": {
+      "region": "Oceania",
+      "language": "en",
+      "source_type": "government",
+      "objective": "Find an accessible original government record documenting an algal or cyanobacterial bloom occurrence in a named natural lake in Oceania between 1950 and 2026, with an explicit occurrence date or year and affirmative bloom terminology.",
+      "query_budget": 2
+    }
+  },
+  {
+    "step": 35,
+    "time": "2026-12-19T12:12:39.612187+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "retrieve:Q002",
+    "reason": "Execute the pending Oceania government-source search to address a documented regional gap before opening additional leads or tasks."
+  },
+  {
+    "step": 36,
+    "time": "2026-12-19T12:12:58.430862+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "check_retrieval:Q002",
+    "reason": "Review the completed Oceania search before admitting its Lake Tūtira lead; the result appears task-compliant but still requires retrieval checking and later independent natural-origin verification."
+  },
+  {
+    "step": 37,
+    "time": "2026-12-19T12:13:06.104475+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "fetch:W004",
+    "reason": "Fetch the admitted Oceania government source to verify the Lake Tūtira bloom evidence before extraction and a separate natural-origin check."
+  },
+  {
+    "step": 38,
+    "time": "2026-12-19T12:13:11.498851+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "extract:W004",
+    "reason": "The Lake Tūtira government source is already fetched and should be extracted and checked for its January 2016 bloom evidence before pursuing independent natural-origin verification."
+  },
+  {
+    "step": 39,
+    "time": "2026-12-19T12:13:35.806703+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "check:W004",
+    "reason": "Lake Tūtira has been extracted but not checked; validate the event wording, relative-date handling, and unresolved natural-lake status before origin work or audit."
+  },
+  {
+    "step": 40,
+    "time": "2026-12-19T12:13:47.431484+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "find_origin:W004_0",
+    "reason": "Lake Tūtira’s 2016 bloom record passed checking but still lacks independent evidence that the waterbody is naturally formed; resolve that eligibility gap before auditing or linking it."
+  },
+  {
+    "step": 41,
+    "time": "2026-12-19T12:14:06.851218+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "verify_origin:W004_0",
+    "reason": "Lake Tūtira has passed event checking and now has independent NIWA evidence of natural landslide-dammed formation; verify the source identity and origin before auditing or inclusion."
+  },
+  {
+    "step": 42,
+    "time": "2026-12-19T12:14:24.941025+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "audit:W004",
+    "reason": "Lake Tutira has checked event and natural-origin evidence, but its required independent record audit is still pending; audit it before linking or further collection."
+  },
+  {
+    "step": 43,
+    "time": "2026-12-19T12:14:53.071214+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "rework:W004",
+    "reason": "The independent audit found a repairable date-role omission: the January 2016 sampling month should be recorded while preserving uncertainty about the exact day; natural origin has already passed independent verification."
+  },
+  {
+    "step": 44,
+    "time": "2026-12-19T12:15:26.491582+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "check:W004",
+    "reason": "Lake Tutira extraction was revised after an audit disagreement, and independent natural-origin verification has passed; run the required source check on the current version before linking."
+  },
+  {
+    "step": 45,
+    "time": "2026-12-19T12:15:41.311934+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "escalate:W004",
+    "reason": "Independent origin checking confirms Lake Tutira is naturally formed, but the source remains in needs_decision with Checker-flagged ambiguity about country support and relative timing; escalate these factual judgments for human review."
+  },
+  {
+    "step": 46,
+    "time": "2026-12-19T12:15:45.377816+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "audit:W004",
+    "reason": "Lake Tutira now has independently checked natural-origin evidence, but the reworked current source version still requires an audit before linking; audit version 2 to assess the remaining country and relative-date issues."
+  },
+  {
+    "step": 47,
+    "time": "2026-12-19T12:16:18.073032+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "inspect_lead:L005",
+    "reason": "Inspect the original government report for a dated Coatepeque bloom; it is a strong unprocessed lead that can expand North American coverage with explicit taxa and likely natural volcanic-lake evidence."
+  },
+  {
+    "step": 48,
+    "time": "2026-12-19T12:16:22.279946+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "fetch:M005",
+    "reason": "Proceed with the admitted original government report for Lake Coatepeque; it is pending source-level extraction and checking and may add a dated South American natural-lake bloom record."
+  },
+  {
+    "step": 49,
+    "time": "2026-12-19T12:16:28.168345+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "inspect_lead:L004",
+    "reason": "Inspect the pending Polish government event record to add missing European coverage; preserve Lake Studzieniczno’s natural-origin status as unresolved until separate geomorphological evidence is checked."
+  },
+  {
+    "step": 50,
+    "time": "2026-12-19T12:16:32.633652+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "fetch:M006",
+    "reason": "Fetch the pending Polish government event record so its bloom evidence can be extracted and checked before separately resolving Lake Studzieniczno’s natural origin."
+  },
+  {
+    "step": 51,
+    "time": "2026-12-19T12:16:39.120709+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "extract:M006",
+    "reason": "The original Polish government source is already fetched and unprocessed; extract its dated bloom evidence before checking and independently resolving Lake Studzieniczno’s natural origin."
+  },
+  {
+    "step": 52,
+    "time": "2026-12-19T12:17:02.775990+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "check:M006",
+    "reason": "M006 has been extracted but not checked; validate its Polish bloom evidence, date roles, and unresolved natural-lake status before origin work or inclusion."
+  },
+  {
+    "step": 53,
+    "time": "2026-12-19T12:17:10.046377+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "find_origin:M006_0",
+    "reason": "The Studzieniczno bloom record passed checking but still lacks independent evidence that the named lake is naturally formed; resolve this scope-critical gap before its required audit."
+  },
+  {
+    "step": 54,
+    "time": "2026-12-19T12:17:28.018605+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "verify_origin:M006_0",
+    "reason": "Studzieniczno has checked bloom evidence and a focused glacial-origin source; verify the original source and identity match before auditing the record."
+  },
+  {
+    "step": 55,
+    "time": "2026-12-19T12:17:43.732515+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "revise_origin:M006_0",
+    "reason": "Studzieniczno passed event checking, but natural origin remains unresolved because the first origin source failed with a URL error; retry with a different accessible original source before auditing."
+  },
+  {
+    "step": 56,
+    "time": "2026-12-19T12:18:03.455719+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "verify_origin:M006_0",
+    "reason": "Studzieniczno has a checked bloom record but still lacks verified natural-lake status; compare the revised municipal ribbon-lake evidence with the event source before auditing."
+  },
+  {
+    "step": 57,
+    "time": "2026-12-19T12:18:11.417430+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "audit:M006",
+    "reason": "M006 passed checking but still requires its independent audit; complete that mandatory review before linking or further origin decisions."
+  },
+  {
+    "step": 58,
+    "time": "2026-12-19T12:18:36.053749+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "inspect_lead:L003",
+    "reason": "Inspect the pending original Lake Biwa monitoring report to recover a promising Asian cyanobacterial-bloom source; its event details still require fetch, extraction, checking, and independent natural-origin verification."
+  },
+  {
+    "step": 59,
+    "time": "2026-12-19T12:18:39.558289+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "fetch:M007",
+    "reason": "M007 is an unfetched original monitoring source with explicit Lake Biwa bloom observations; inspect it next while other unresolved sources are blocked by access or already escalated."
+  },
+  {
+    "step": 60,
+    "time": "2026-12-19T12:18:57.480937+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "escalate:W004",
+    "reason": "Lake Tūtira’s natural origin is independently supported, but the event source leaves country attribution and relative bloom timing ambiguous; these factual issues require human review."
+  },
+  {
+    "step": 61,
+    "time": "2026-12-19T12:19:07.231941+00:00",
+    "active_skill": "verify-natural-lake",
+    "strategy_version": 0,
+    "action_id": "use_skill:recover-source-leads",
+    "reason": "Three admitted original leads remain pending after fetch failures from excessive length or HTTP access; activate the recovery workflow to pursue accessible, provenance-preserving inspection before adding more searches."
+  },
+  {
+    "step": 62,
+    "time": "2026-12-19T12:19:15.322687+00:00",
+    "active_skill": "recover-source-leads",
+    "strategy_version": 0,
+    "action_id": "create_task",
+    "reason": "Add the eighth bounded source while addressing the remaining North American coverage and source-diversity gap with an original reliable-news event lead.",
+    "task": {
+      "region": "North America",
+      "language": "en",
+      "source_type": "news",
+      "objective": "Find an accessible reliable local-news report documenting a laboratory-confirmed algal or cyanobacterial bloom occurrence in a named natural North American lake between 1950 and 2026, with an explicit occurrence date or year and affirmative bloom terminology.",
+      "query_budget": 2
+    }
+  },
+  {
+    "step": 63,
+    "time": "2026-12-19T12:19:19.145341+00:00",
+    "active_skill": "recover-source-leads",
+    "strategy_version": 0,
+    "action_id": "retrieve:Q003",
+    "reason": "Execute the pending bounded North America news search before creating additional tasks; this addresses a documented regional coverage gap and may yield the batch’s next original event lead."
+  },
+  {
+    "step": 64,
+    "time": "2026-12-19T12:19:43.845967+00:00",
+    "active_skill": "recover-source-leads",
+    "strategy_version": 0,
+    "action_id": "check_retrieval:Q003",
+    "reason": "The North America news search is complete but has not passed retrieval review; check its date-role, natural-lake claim, and source suitability before inspecting lead L008."
+  },
+  {
+    "step": 65,
+    "time": "2026-12-19T12:19:54.728261+00:00",
+    "active_skill": "recover-source-leads",
+    "strategy_version": 0,
+    "action_id": "inspect_lead:L008",
+    "reason": "Inspect the original NBC 26 article to verify the missing event year and confirmation method before deciding whether the Green Lake record qualifies."
+  },
+  {
+    "step": 66,
+    "time": "2026-12-19T12:19:58.591002+00:00",
+    "active_skill": "recover-source-leads",
+    "strategy_version": 0,
+    "action_id": "fetch:M008",
+    "reason": "Inspect the pending Green Lake original article to resolve the occurrence year and confirmation method before deciding whether the North America lead is usable or needs retrieval revision."
+  },
+  {
+    "step": 67,
+    "time": "2026-12-19T12:20:01.869744+00:00",
+    "active_skill": "recover-source-leads",
+    "strategy_version": 0,
+    "action_id": "extract:M008",
+    "reason": "M008 is already fetched and directly addresses the unresolved North American lead; extraction is the next required step to verify the event year, confirmation method, and natural-lake claim before checking."
+  },
+  {
+    "step": 68,
+    "time": "2026-12-19T12:20:16.822685+00:00",
+    "active_skill": "recover-source-leads",
+    "strategy_version": 0,
+    "action_id": "check:M008",
+    "reason": "Green Lake has been extracted but not checked; validate its natural-lake evidence and unresolved occurrence year before further retrieval or linking."
+  },
+  {
+    "step": 69,
+    "time": "2026-12-19T12:20:31.258338+00:00",
+    "active_skill": "recover-source-leads",
+    "strategy_version": 0,
+    "action_id": "rework:M008",
+    "reason": "Checker findings are repairable: preserve the unnormalized Sept. 16 and Sept. 19 roles, remove bloom extent from lake_area, and relabel the 200-foot depth as spatial extent."
+  },
+  {
+    "step": 70,
+    "time": "2026-12-19T12:20:44.794899+00:00",
+    "active_skill": "recover-source-leads",
+    "strategy_version": 0,
+    "action_id": "check:M008",
+    "reason": "M008 has been extracted and reworked but still lacks Checker review; checking it now is the required next gate and will determine whether the unresolved event year needs further repair or human escalation."
+  }
+]

@@ -1,0 +1,61 @@
+{
+  "objective": "Read and extract the independently found source leads under the saved Overleaf collection protocol: NATURAL LAKES only, no reservoirs/rivers/artificial/HAEDAT. Every source must be actually fetched before extraction. Ignore any speculative natural-lake status in the audit lead; infer only from current original text. Include historical events, all algal taxa; maintain exact date roles, units, evidence. Do not equate annual monitoring or non-bloom observations with independent events. All candidates await human verification.",
+  "sources": [
+    {
+      "id": "A001",
+      "url": "https://mongabay.co.id/2022/02/09/danau-lindu-kini-tak-seperti-dulu/",
+      "title": "Danau Lindu Kini Tak Seperti Dulu",
+      "source_type": "news",
+      "discovered_by": "independent_coverage_audit",
+      "reported_country": "Indonesia"
+    },
+    {
+      "id": "A002",
+      "url": "https://foto.bisnis.com/view/20261021/2014466/ledakan-alga-ancam-ekosistem-danau-mawang-gowa",
+      "title": "Ledakan Alga Ancam Ekosistem Danau Mawang Gowa",
+      "source_type": "news",
+      "discovered_by": "independent_coverage_audit",
+      "reported_country": "Indonesia"
+    },
+    {
+      "id": "A003",
+      "url": "https://eventoscientificos.ifsc.edu.br/index.php/sepei/sepei2014/paper/download/689/637#page=1",
+      "title": "Floração de cianobactérias e o efeito sobre a biota aquática na Lagoa do Peri, SC, Brasil",
+      "source_type": "paper",
+      "discovered_by": "independent_coverage_audit",
+      "reported_country": "Brazil"
+    },
+    {
+      "id": "A004",
+      "url": "https://www.pref.shiga.lg.jp/dk00/press-release/30184.html",
+      "title": "琵琶湖でのアオコの発生について（第1号）",
+      "source_type": "government",
+      "discovered_by": "independent_coverage_audit",
+      "reported_country": "Japan"
+    },
+    {
+      "id": "A005",
+      "url": "https://www.lberi.jp/read/publications/news/no40_shitenronten",
+      "title": "びわ湖みらい第40号：琵琶湖におけるアオコについて",
+      "source_type": "news",
+      "discovered_by": "independent_coverage_audit",
+      "reported_country": "Japan"
+    },
+    {
+      "id": "A006",
+      "url": "https://www.nies.go.jp/pr/news-and-updates/2018/20180531/20180531.html",
+      "title": "宍道湖、網走湖などの汽水湖でアオコが出現するメカニズムを解明",
+      "source_type": "government",
+      "discovered_by": "independent_coverage_audit",
+      "reported_country": "Japan"
+    },
+    {
+      "id": "A007",
+      "url": "https://www.nies.go.jp/kanko/gyomu/pdf/f072-1995.pdf#page=61",
+      "title": "北海道における水の華の発生状況",
+      "source_type": "paper",
+      "discovered_by": "independent_coverage_audit",
+      "reported_country": "Japan"
+    }
+  ]
+}

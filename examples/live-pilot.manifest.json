@@ -1,0 +1,5 @@
+{
+  "objective": "Small feasibility pilot: find specific lake algal bloom evidence in Brazil and the United Kingdom during 2023. Use local-language government or news materials where possible. Aim for one accessible source per region, at most two regions and two sources total. This is a limited pipeline test, not a global inventory. Main should create one bounded retrieval task per region, then process sources and audit them. Do not use HAEDAT. Prefer text HTML, not PDFs. Record gaps honestly.",
+  "regions": ["Brazil", "United Kingdom"],
+  "sources": []
+}

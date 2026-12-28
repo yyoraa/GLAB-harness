@@ -1,0 +1,25 @@
+[
+  {
+    "id": "ORIGIN_BIWA",
+    "url": "https://www.pref.shiga.lg.jp/miryoku/20012.html",
+    "lake_id": "local:JP:Biwa",
+    "aliases": [
+      "琵琶湖",
+      "Lake Biwa"
+    ],
+    "event_hosts": [
+      "www.pref.shiga.lg.jp",
+      "www.lberi.jp"
+    ],
+    "country": "Japan",
+    "quote": "その後、断層運動によって移動し現在に至っています。",
+    "source_sha256": "2c0d944c088abc1a9af0db0a0c0fee2a1315ad46ff485c4c7114269bf9f520cb",
+    "fetched_at": "2026-12-19T11:41:48.906217+00:00",
+    "status": "source_checked_by_assistant_not_human",
+    "human_verified": false,
+    "country_aliases": [
+      "Japan",
+      "日本"
+    ]
+  }
+]

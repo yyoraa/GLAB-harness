@@ -1,0 +1,15 @@
+{
+  "provider": "openai_compatible",
+  "base_url": "https://YOUR-PROVIDER/v1",
+  "model": "YOUR-MODEL",
+  "api_key_env": "GLAB_API_KEY",
+  "max_calls": 30,
+  "max_tokens": 200000,
+  "max_output_tokens": 3000,
+  "max_sources": 10,
+  "max_source_chars": 40000,
+  "max_seconds": 600,
+  "max_reworks": 1,
+  "audit_fraction": 0.2,
+  "seed": 42
+}

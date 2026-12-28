@@ -1,0 +1,39 @@
+{
+  "run": {
+    "version": "0.6.0",
+    "started_at": "2026-12-19T13:13:31.665109+00:00",
+    "mode": "multi_agent",
+    "controller": "llm_main",
+    "execution": "live_model",
+    "model": "gpt-5.6-sol",
+    "role_models": {},
+    "reasoning_effort": "medium",
+    "manifest_hash": "f8b7d3233aa6a98d1a56f3024cea14350dfe1df768e6dbd2e72a8c8d8cf4e58a",
+    "code_hash": "f95a32940c5d38383099c9bc7963b857c7db4a6dfbe5daccb90a92d047b2b75d",
+    "limits": {
+      "max_steps": 45,
+      "max_calls": 65,
+      "max_tokens": 2000000,
+      "max_sources": 3,
+      "max_seconds": 900,
+      "max_reworks": 1
+    },
+    "calls": 3,
+    "conservative_reserved_tokens": 41359,
+    "actual_reported_tokens": 32737,
+    "source_count": 0,
+    "candidate_count": 0,
+    "error_count": 1,
+    "unresolved_error_count": 1,
+    "complete": false,
+    "main_steps": 3,
+    "finished_at": "2026-12-19T13:13:55.737221+00:00"
+  },
+  "errors": [
+    {
+      "stage": "main",
+      "error": "Workflow requires unique eligible source IDs within concurrency limit"
+    }
+  ],
+  "correction": "Make source_ids mandatory in the full JSON example and action argument schema; reject missing IDs without defaulting to an implicit source selection."
+}

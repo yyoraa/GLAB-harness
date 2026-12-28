@@ -1,0 +1,120 @@
+{
+  "skill_catalog": {
+    "recover-source-leads": {
+      "definition": {
+        "name": "recover-source-leads",
+        "purpose": "Recover useful rejected search URLs without promoting them to event truth.",
+        "trigger": "Retrieval rejected useful partial results or earlier sources remain unprocessed.",
+        "steps": [
+          "inspect_lead",
+          "fetch",
+          "extract",
+          "check",
+          "audit"
+        ],
+        "guidance": {
+          "checker": "For retrieval, partial geographic coverage is a gap, not grounds to reject every useful URL. At extraction, require original evidence for all event fields."
+        },
+        "evidence": "Earlier broad search rejected useful partial-coverage leads."
+      },
+      "origin": "builtin",
+      "status": "procedure_not_effectiveness_claim"
+    },
+    "verify-natural-lake": {
+      "definition": {
+        "name": "verify-natural-lake",
+        "purpose": "Find and check independent evidence that the event concerns the same natural lake.",
+        "trigger": "A bloom candidate lacks explicit natural-origin evidence.",
+        "steps": [
+          "find_origin",
+          "revise_origin",
+          "verify_origin"
+        ],
+        "guidance": {
+          "extractor": "A lake name, freshwater status or lake size is not proof of natural origin. Preserve unknown status until original evidence supports it."
+        },
+        "evidence": "Earlier extraction inferred natural origin from freshwater/lake wording."
+      },
+      "origin": "builtin",
+      "status": "procedure_not_effectiveness_claim"
+    },
+    "independent-coverage-search": {
+      "definition": {
+        "name": "independent-coverage-search",
+        "purpose": "Search independently for missed documentary leads.",
+        "trigger": "A bounded batch has geographic/language gaps or few useful sources.",
+        "steps": [
+          "coverage_audit",
+          "inspect_lead",
+          "fetch",
+          "extract",
+          "check"
+        ],
+        "guidance": {
+          "retrieval": "Use local-language original sources; distinguish no result from inability to access or inspect a source."
+        },
+        "evidence": "A second independent search found additional sources in earlier batches."
+      },
+      "origin": "builtin",
+      "status": "procedure_not_effectiveness_claim"
+    },
+    "distinguish-exception-years": {
+      "definition": {
+        "name": "distinguish-exception-years",
+        "purpose": "Prevent historical exception, comparison, and no-bloom years from being recorded as bloom-event years.",
+        "trigger": "A source discusses bloom history, first/last occurrence, recurrence, or years when blooms did not occur.",
+        "steps": [
+          "extract",
+          "check"
+        ],
+        "guidance": {
+          "extractor": "Classify each cited year by the source's explicit relation to bloom occurrence. Record a year as an event year only when the original text affirmatively supports occurrence; preserve no-bloom, exception, comparison, and ambiguous years separately.",
+          "checker": "Compare every extracted event year with its surrounding original-language sentence and reject years supported only as no-bloom exceptions, historical comparisons, or ambiguous chronology."
+        },
+        "evidence": "Prior Biwa extraction confused the report's 1984 and 2014 no-bloom exception years with bloom years."
+      },
+      "origin": "persisted_main",
+      "status": "candidate_unvalidated",
+      "definition_hash": "a85b2be45f548de18ef1bbdfeff519533f10a24c0ae1e021b886c72481cb0a33"
+    }
+  },
+  "active_skill": "recover-source-leads",
+  "skill_events": [
+    {
+      "event": "activated",
+      "name": "recover-source-leads",
+      "time": "2026-12-19T12:04:47.274913+00:00",
+      "reason": "A pending original government lead for Lake Biwa is already available; activate the lead-recovery workflow before inspecting and validating it.",
+      "calls_before": 1,
+      "errors_before": 0,
+      "candidates_before": 0
+    },
+    {
+      "event": "activated",
+      "name": "distinguish-exception-years",
+      "time": "2026-12-19T12:04:57.738591+00:00",
+      "reason": "The fetched Lake Biwa history source discusses bloom chronology, and prior Biwa work specifically confused no-bloom exception years with event years; activate the targeted extraction/checking workflow before extraction.",
+      "calls_before": 4,
+      "errors_before": 0,
+      "candidates_before": 0
+    },
+    {
+      "event": "activated",
+      "name": "verify-natural-lake",
+      "time": "2026-12-19T12:06:30.244523+00:00",
+      "reason": "Lake Biwa’s event evidence passed checking, but its natural-lake status remains unknown; activate the origin-verification workflow before auditing or linking the source.",
+      "calls_before": 13,
+      "errors_before": 0,
+      "candidates_before": 2
+    },
+    {
+      "event": "activated",
+      "name": "recover-source-leads",
+      "time": "2026-12-19T12:19:07.231991+00:00",
+      "reason": "Three admitted original leads remain pending after fetch failures from excessive length or HTTP access; activate the recovery workflow to pursue accessible, provenance-preserving inspection before adding more searches.",
+      "calls_before": 96,
+      "errors_before": 7,
+      "candidates_before": 7
+    }
+  ]
+}
